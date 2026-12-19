@@ -1,77 +1,31 @@
 {
   "schemaVersion": "market-opportunity.v1",
   "moduleId": "veille-archi-marches",
-  "generatedAt": "2026-12-18T11:29:42.863Z",
-  "exportedAt": "2026-12-18T11:29:44.111Z",
-  "count": 69,
+  "generatedAt": "2026-12-19T10:54:40.598Z",
+  "exportedAt": "2026-12-19T10:54:42.002Z",
+  "count": 66,
   "changes": {
     "baselineAvailable": true,
-    "added": 5,
+    "added": 1,
     "removed": 4,
-    "updated": 3,
+    "updated": 54,
     "addedKeys": [
-      "ted:880647-2026",
-      "ted:881248-2026",
-      "bosa:0c153497-7748-4bff-b918-462d55bbc258",
-      "bosa:66c253ad-daa0-416d-b24d-6cf311b51f27",
-      "bosa:ddfcc39f-7f23-4fdd-b5fb-ef760ff96774"
+      "bosa:8745a8e8-7871-4768-a1a6-ce21a9cec1da"
     ],
     "removedKeys": [
-      "bosa:45852ac9-19bf-4479-93de-d04c8812ba92",
-      "bosa:f26da2d3-974d-4a9a-b982-ff8157315bb6",
-      "bosa:111c5621-e8c1-4d02-8cd3-4039218dd50d",
-      "bosa:7445c02e-2696-4669-9d3c-77c3038636cc"
+      "ted:767854-2026",
+      "ted:801855-2026",
+      "bosa:440aaa93-dadf-4b5d-8558-dbef3f036573",
+      "bosa:2e6b8732-b1a8-4e66-8e32-2839bc7d5d9a"
     ]
   },
   "sourceCounts": {
-    "ted": 12,
-    "bosa": 56,
+    "ted": 10,
+    "bosa": 55,
     "bma": 1,
     "vlaams": 0
   },
   "opportunities": [
-    {
-      "id": "TED-767854-2026",
-      "realNotice": true,
-      "sourceId": "ted",
-      "noticeId": "767854-2026",
-      "noticeIdentifier": "6efe404d-0a34-47b3-97b5-381ff876d52e",
-      "publicationNumber": "767854-2026",
-      "retrievedAt": "2026-12-18T11:29:20.350Z",
-      "retrievalMethod": "TED Search API v3",
-      "noticeUrl": "https://ted.europa.eu/fr/notice/-/detail/767854-2026",
-      "rawHtmlUrl": "https://ted.europa.eu/fr/notice/767854-2026/html",
-      "documentsUrl": "https://ted.europa.eu/nl/notice/767854-2026/pdfs",
-      "language": "NL",
-      "title": "Projectstudie van de nieuwe welzijnssite in Ruisbroek",
-      "buyer": "Gemeente Sint-Pieters-Leeuw",
-      "buyerGroupId": "communes-cpas",
-      "region": "Bruxelles",
-      "serviceType": "Architecture",
-      "procedure": "Procedure ouverte",
-      "cpv": [
-        "71200000"
-      ],
-      "worksAmount": null,
-      "feeAmount": null,
-      "publishedAt": "2026-11-05",
-      "deadline": "2026-12-18",
-      "status": "Avis TED reel",
-      "risk": "Eleve",
-      "matchBase": 80,
-      "summary": "Avis TED 767854-2026, publie le 2026-11-05. Donnees issues de TED Search API v3. Montant des travaux non transmis par TED: a determiner.",
-      "keywords": [
-        "Architecture",
-        "Bruxelles",
-        "NL",
-        "TED",
-        "marches publics",
-        "architecture",
-        "Belgique – Services d'architecture – Projectstudie van de nieuwe welzijnssite in Ruisbroek",
-        "71200000"
-      ],
-      "firstSeenAt": "2026-11-05T14:49:54.868Z"
-    },
     {
       "id": "TED-796024-2026",
       "realNotice": true,
@@ -79,7 +33,7 @@
       "noticeId": "796024-2026",
       "noticeIdentifier": "ffaa5647-cb62-4af8-b021-03b9bfaf673f",
       "publicationNumber": "796024-2026",
-      "retrievedAt": "2026-12-18T11:29:20.350Z",
+      "retrievedAt": "2026-12-19T10:54:18.141Z",
       "retrievalMethod": "TED Search API v3",
       "noticeUrl": "https://ted.europa.eu/fr/notice/-/detail/796024-2026",
       "rawHtmlUrl": "https://ted.europa.eu/fr/notice/796024-2026/html",
@@ -115,55 +69,13 @@
       "firstSeenAt": "2026-11-16T13:50:53.001Z"
     },
     {
-      "id": "TED-801855-2026",
-      "realNotice": true,
-      "sourceId": "ted",
-      "noticeId": "801855-2026",
-      "noticeIdentifier": "916cf4ab-a528-4b9c-b340-a0ea10162cce",
-      "publicationNumber": "801855-2026",
-      "retrievedAt": "2026-12-18T11:29:20.350Z",
-      "retrievalMethod": "TED Search API v3",
-      "noticeUrl": "https://ted.europa.eu/fr/notice/-/detail/801855-2026",
-      "rawHtmlUrl": "https://ted.europa.eu/fr/notice/801855-2026/html",
-      "documentsUrl": "https://ted.europa.eu/fr/notice/801855-2026/pdfs",
-      "language": "FR",
-      "title": "Accord-cadre : Auteur de projet dans le cadre de la rénovation de toitures",
-      "buyer": "Université Libre de Bruxelles",
-      "buyerGroupId": "higher-education",
-      "region": "Belgique",
-      "serviceType": "Architecture",
-      "procedure": "Procedure ouverte",
-      "cpv": [
-        "71200000"
-      ],
-      "worksAmount": null,
-      "feeAmount": null,
-      "publishedAt": "2026-11-18",
-      "deadline": "2026-12-18",
-      "status": "Avis TED reel",
-      "risk": "Eleve",
-      "matchBase": 80,
-      "summary": "Avis TED 801855-2026, publie le 2026-11-18. Donnees issues de TED Search API v3. Montant des travaux non transmis par TED: a determiner.",
-      "keywords": [
-        "Architecture",
-        "Belgique",
-        "FR",
-        "TED",
-        "marches publics",
-        "architecture",
-        "Belgique – Services d'architecture – Accord-cadre : Auteur de projet dans le cadre de la rénovation de toitures",
-        "71200000"
-      ],
-      "firstSeenAt": "2026-11-18T14:21:26.968Z"
-    },
-    {
       "id": "TED-849788-2026",
       "realNotice": true,
       "sourceId": "ted",
       "noticeId": "849788-2026",
       "noticeIdentifier": "a13cbb60-ae49-45f2-9ee4-ada4c5792d7c",
       "publicationNumber": "849788-2026",
-      "retrievedAt": "2026-12-18T11:29:20.350Z",
+      "retrievedAt": "2026-12-19T10:54:18.141Z",
       "retrievalMethod": "TED Search API v3",
       "noticeUrl": "https://ted.europa.eu/fr/notice/-/detail/849788-2026",
       "rawHtmlUrl": "https://ted.europa.eu/fr/notice/849788-2026/html",
@@ -207,7 +119,7 @@
       "noticeId": "849967-2026",
       "noticeIdentifier": "9de0d9a0-c379-49a8-8ecb-afb6ccb18b80",
       "publicationNumber": "849967-2026",
-      "retrievedAt": "2026-12-18T11:29:20.350Z",
+      "retrievedAt": "2026-12-19T10:54:18.141Z",
       "retrievalMethod": "TED Search API v3",
       "noticeUrl": "https://ted.europa.eu/fr/notice/-/detail/849967-2026",
       "rawHtmlUrl": "https://ted.europa.eu/fr/notice/849967-2026/html",
@@ -249,7 +161,7 @@
       "noticeId": "856423-2026",
       "noticeIdentifier": "8d342d89-004f-42f7-a1b8-433fa92cb04b",
       "publicationNumber": "856423-2026",
-      "retrievedAt": "2026-12-18T11:29:20.350Z",
+      "retrievedAt": "2026-12-19T10:54:18.141Z",
       "retrievalMethod": "TED Search API v3",
       "noticeUrl": "https://ted.europa.eu/fr/notice/-/detail/856423-2026",
       "rawHtmlUrl": "https://ted.europa.eu/fr/notice/856423-2026/html",
@@ -291,7 +203,7 @@
       "noticeId": "864870-2026",
       "noticeIdentifier": "0ccec091-c364-454f-b674-85a26e6fde43",
       "publicationNumber": "864870-2026",
-      "retrievedAt": "2026-12-18T11:29:20.350Z",
+      "retrievedAt": "2026-12-19T10:54:18.141Z",
       "retrievalMethod": "TED Search API v3",
       "noticeUrl": "https://ted.europa.eu/fr/notice/-/detail/864870-2026",
       "rawHtmlUrl": "https://ted.europa.eu/fr/notice/864870-2026/html",
@@ -333,7 +245,7 @@
       "noticeId": "876848-2026",
       "noticeIdentifier": "a11d9609-abcd-48d8-9cc9-85813feb2fa2",
       "publicationNumber": "876848-2026",
-      "retrievedAt": "2026-12-18T11:29:20.350Z",
+      "retrievedAt": "2026-12-19T10:54:18.141Z",
       "retrievalMethod": "TED Search API v3",
       "noticeUrl": "https://ted.europa.eu/fr/notice/-/detail/876848-2026",
       "rawHtmlUrl": "https://ted.europa.eu/fr/notice/876848-2026/html",
@@ -375,7 +287,7 @@
       "noticeId": "876974-2026",
       "noticeIdentifier": "fa779af2-6b83-496d-9777-71da1aeaa18a",
       "publicationNumber": "876974-2026",
-      "retrievedAt": "2026-12-18T11:29:20.350Z",
+      "retrievedAt": "2026-12-19T10:54:18.141Z",
       "retrievalMethod": "TED Search API v3",
       "noticeUrl": "https://ted.europa.eu/fr/notice/-/detail/876974-2026",
       "rawHtmlUrl": "https://ted.europa.eu/fr/notice/876974-2026/html",
@@ -419,7 +331,7 @@
       "noticeId": "878564-2026",
       "noticeIdentifier": "44487c23-839d-458c-aeaf-c7dabaa00e97",
       "publicationNumber": "878564-2026",
-      "retrievedAt": "2026-12-18T11:29:20.350Z",
+      "retrievedAt": "2026-12-19T10:54:18.141Z",
       "retrievalMethod": "TED Search API v3",
       "noticeUrl": "https://ted.europa.eu/fr/notice/-/detail/878564-2026",
       "rawHtmlUrl": "https://ted.europa.eu/fr/notice/878564-2026/html",
@@ -461,7 +373,7 @@
       "noticeId": "880647-2026",
       "noticeIdentifier": "69dea1f7-991f-47f5-80c3-caf1559612a8",
       "publicationNumber": "880647-2026",
-      "retrievedAt": "2026-12-18T11:29:20.350Z",
+      "retrievedAt": "2026-12-19T10:54:18.141Z",
       "retrievalMethod": "TED Search API v3",
       "noticeUrl": "https://ted.europa.eu/fr/notice/-/detail/880647-2026",
       "rawHtmlUrl": "https://ted.europa.eu/fr/notice/880647-2026/html",
@@ -505,7 +417,7 @@
       "noticeId": "881248-2026",
       "noticeIdentifier": "11525389-d6e5-4365-a5a7-18e8846a878b",
       "publicationNumber": "881248-2026",
-      "retrievedAt": "2026-12-18T11:29:20.350Z",
+      "retrievedAt": "2026-12-19T10:54:18.141Z",
       "retrievalMethod": "TED Search API v3",
       "noticeUrl": "https://ted.europa.eu/fr/notice/-/detail/881248-2026",
       "rawHtmlUrl": "https://ted.europa.eu/fr/notice/881248-2026/html",
@@ -554,7 +466,7 @@
       "publicationReferenceNumbersBDA": [
         "PPP07V-2187/6594/2026323_001"
       ],
-      "retrievedAt": "2026-12-18T11:29:23.016Z",
+      "retrievedAt": "2026-12-19T10:54:20.684Z",
       "retrievalMethod": "BOSA e-Procurement Search API",
       "noticeUrl": "https://www.publicprocurement.be/publication-workspaces/ce2133f0-eff8-4d8c-968f-f6e11cc250fd/general",
       "documentsUrl": "https://www.publicprocurement.be/publication-workspaces/ce2133f0-eff8-4d8c-968f-f6e11cc250fd/documents",
@@ -600,10 +512,10 @@
         "Architectuuropdracht voor bouw kinderdagverblijf op de site 'Castelhof'",
         "Dilbeek",
         "71200000",
-        "Services d'architecture",
-        "Architectural and related services",
         "Dienstverlening op het gebied van architectuur en dergelijke",
-        "Dienstleistungen von Architekturbüros"
+        "Dienstleistungen von Architekturbüros",
+        "Architectural and related services",
+        "Services d'architecture"
       ],
       "firstSeenAt": "2026-11-26T15:29:28.854Z"
     },
@@ -620,7 +532,7 @@
       "publicationReferenceNumbersBDA": [
         "PPP02F-1636/6144/2026/029_001"
       ],
-      "retrievedAt": "2026-12-18T11:29:23.016Z",
+      "retrievedAt": "2026-12-19T10:54:20.684Z",
       "retrievalMethod": "BOSA e-Procurement Search API",
       "noticeUrl": "https://www.publicprocurement.be/publication-workspaces/20de23cb-a227-4fc0-8bee-457d6965ba9b/general",
       "documentsUrl": "https://www.publicprocurement.be/publication-workspaces/20de23cb-a227-4fc0-8bee-457d6965ba9b/documents",
@@ -666,10 +578,10 @@
         "2026 - Opmaak van een gemeentelijk beleidsplan ruimte incl. plan-MER",
         "Zele",
         "71400000",
-        "Services d'urbanisme et d'architecture paysagère",
         "Dienstverlening op het gebied van stedenbouw en landschapsarchitectuur",
         "Stadtplanung und Landschaftsgestaltung",
-        "Urban planning and landscape architectural services"
+        "Urban planning and landscape architectural services",
+        "Services d'urbanisme et d'architecture paysagère"
       ],
       "firstSeenAt": "2026-11-17T14:42:54.222Z"
     },
@@ -686,7 +598,7 @@
       "publicationReferenceNumbersBDA": [
         "BRUGGE-2026-030-LD_pub01"
       ],
-      "retrievedAt": "2026-12-18T11:29:23.016Z",
+      "retrievedAt": "2026-12-19T10:54:20.684Z",
       "retrievalMethod": "BOSA e-Procurement Search API",
       "noticeUrl": "https://www.publicprocurement.be/publication-workspaces/a49cf696-f48c-48f1-bde4-f9c73b707f97/general",
       "documentsUrl": "https://www.publicprocurement.be/publication-workspaces/a49cf696-f48c-48f1-bde4-f9c73b707f97/documents",
@@ -708,8 +620,8 @@
       "procedure": "Procedure negociee",
       "cpv": [
         "71410000",
-        "90711400",
-        "90711000"
+        "90711000",
+        "90711400"
       ],
       "contractNatures": [
         "SERVICES"
@@ -734,20 +646,20 @@
         "Raamovereenkomst voor het opmaken van plan-MER-screenings en plan-MER-rapporten voor stedenbouwkundige verordeningen en ruimtelijke uitvoeringsplannen voor Brugge",
         "Brugge",
         "71410000",
-        "90711400",
         "90711000",
-        "Stedenbouw",
+        "90711400",
         "Urban planning services",
         "Stadtplanung",
         "Services d'urbanisme",
-        "Environmental Impact Assessment (EIA) services other than for construction",
-        "Uitvoeren van milieueffectstudie voor andere dan bouwwerkzaamheden",
-        "Dienstleistungen im Zusammenhang mit der Umweltfolgenabschätzung in anderen Bereichen als dem Bausektor",
-        "Services d'évaluation de l'impact sur l'environnement (EIA) autres que pour la construction",
+        "Stedenbouw",
         "Milieueffectstudie voor andere dan bouwwerkzaamheden",
+        "Évaluation de l'impact sur l'environnement autre que pour la construction",
         "Environmental impact assessment other than for construction",
         "Umweltfolgenabschätzung in anderen Bereichen als dem Bausektor",
-        "Évaluation de l'impact sur l'environnement autre que pour la construction"
+        "Dienstleistungen im Zusammenhang mit der Umweltfolgenabschätzung in anderen Bereichen als dem Bausektor",
+        "Services d'évaluation de l'impact sur l'environnement (EIA) autres que pour la construction",
+        "Environmental Impact Assessment (EIA) services other than for construction",
+        "Uitvoeren van milieueffectstudie voor andere dan bouwwerkzaamheden"
       ],
       "firstSeenAt": "2026-12-04T06:08:50.712Z"
     },
@@ -764,7 +676,7 @@
       "publicationReferenceNumbersBDA": [
         "PPP02Z-3248/6317/2026/3248_001"
       ],
-      "retrievedAt": "2026-12-18T11:29:23.016Z",
+      "retrievedAt": "2026-12-19T10:54:20.684Z",
       "retrievalMethod": "BOSA e-Procurement Search API",
       "noticeUrl": "https://www.publicprocurement.be/publication-workspaces/fb29be0a-ca91-45da-8099-dac2370aec0b/general",
       "documentsUrl": "https://www.publicprocurement.be/publication-workspaces/fb29be0a-ca91-45da-8099-dac2370aec0b/documents",
@@ -786,9 +698,9 @@
       "procedure": "Procedure ouverte",
       "cpv": [
         "71221000",
+        "71223000",
         "71240000",
-        "71200000",
-        "71223000"
+        "71200000"
       ],
       "contractNatures": [
         "SERVICES"
@@ -813,25 +725,25 @@
         "aanstellen van een architect voor de uitbouw van ontmoetingscentrum Utendoale",
         "Heuvelland",
         "71221000",
+        "71223000",
         "71240000",
         "71200000",
-        "71223000",
         "Diensten door architectenbureaus voor gebouwen",
-        "Services d'architecte pour les bâtiments",
         "Dienstleistungen von Architekturbüros bei Gebäuden",
+        "Services d'architecte pour les bâtiments",
         "Architectural services for buildings",
-        "Services d'architecture, d'ingénierie et de planification",
-        "Dienstverlening op het gebied van architectuur, bouwkunde en planning",
-        "Architectural, engineering and planning services",
-        "Dienstleistungen von Architektur- und Ingenieurbüros sowie planungsbezogene Leistungen",
-        "Services d'architecture",
-        "Architectural and related services",
-        "Dienstverlening op het gebied van architectuur en dergelijke",
-        "Dienstleistungen von Architekturbüros",
+        "Architectural services for building extensions",
+        "Diensten door architectenbureaus voor uitbreidingsverbouwingen",
         "Services d'architecte pour des travaux d'extension de bâtiment",
         "Dienstleistungen von Architekturbüros bei raumbildenden Ausbauten",
-        "Diensten door architectenbureaus voor uitbreidingsverbouwingen",
-        "Architectural services for building extensions"
+        "Architectural, engineering and planning services",
+        "Dienstleistungen von Architektur- und Ingenieurbüros sowie planungsbezogene Leistungen",
+        "Services d'architecture, d'ingénierie et de planification",
+        "Dienstverlening op het gebied van architectuur, bouwkunde en planning",
+        "Dienstverlening op het gebied van architectuur en dergelijke",
+        "Dienstleistungen von Architekturbüros",
+        "Architectural and related services",
+        "Services d'architecture"
       ],
       "firstSeenAt": "2026-12-16T01:24:21.458Z"
     },
@@ -847,7 +759,7 @@
       "publicationReferenceNumbersBDA": [
         "PPP04C-2064/6365/SPSO 2026-03_001"
       ],
-      "retrievedAt": "2026-12-18T11:29:23.016Z",
+      "retrievedAt": "2026-12-19T10:54:20.684Z",
       "retrievalMethod": "BOSA e-Procurement Search API",
       "noticeUrl": "https://www.publicprocurement.be/publication-workspaces/3733caa2-05b3-4bb3-b24e-ea13004f34f2/general",
       "documentsUrl": "https://www.publicprocurement.be/publication-workspaces/3733caa2-05b3-4bb3-b24e-ea13004f34f2/documents",
@@ -893,10 +805,10 @@
         "Opmaak RUP Schaarbeeklei",
         "Vilvoorde",
         "71400000",
-        "Services d'urbanisme et d'architecture paysagère",
         "Dienstverlening op het gebied van stedenbouw en landschapsarchitectuur",
         "Stadtplanung und Landschaftsgestaltung",
-        "Urban planning and landscape architectural services"
+        "Urban planning and landscape architectural services",
+        "Services d'urbanisme et d'architecture paysagère"
       ],
       "firstSeenAt": "2026-12-16T01:24:21.458Z"
     },
@@ -913,7 +825,7 @@
       "publicationReferenceNumbersBDA": [
         "AANVLDZ_2026_pub01"
       ],
-      "retrievedAt": "2026-12-18T11:29:23.016Z",
+      "retrievedAt": "2026-12-19T10:54:20.684Z",
       "retrievalMethod": "BOSA e-Procurement Search API",
       "noticeUrl": "https://www.publicprocurement.be/publication-workspaces/72104c4b-ff65-41c6-8a63-c22e6ec28284/general",
       "documentsUrl": "https://www.publicprocurement.be/publication-workspaces/72104c4b-ff65-41c6-8a63-c22e6ec28284/documents",
@@ -961,14 +873,14 @@
         "Katholieke Basisscholen Zonhoven",
         "71200000",
         "71240000",
-        "Services d'architecture",
-        "Architectural and related services",
         "Dienstverlening op het gebied van architectuur en dergelijke",
         "Dienstleistungen von Architekturbüros",
-        "Services d'architecture, d'ingénierie et de planification",
-        "Dienstverlening op het gebied van architectuur, bouwkunde en planning",
+        "Architectural and related services",
+        "Services d'architecture",
         "Architectural, engineering and planning services",
-        "Dienstleistungen von Architektur- und Ingenieurbüros sowie planungsbezogene Leistungen"
+        "Dienstleistungen von Architektur- und Ingenieurbüros sowie planungsbezogene Leistungen",
+        "Services d'architecture, d'ingénierie et de planification",
+        "Dienstverlening op het gebied van architectuur, bouwkunde en planning"
       ],
       "firstSeenAt": "2026-12-02T00:02:51.186Z"
     },
@@ -984,7 +896,7 @@
       "publicationReferenceNumbersBDA": [
         "PPP0YL-145/6153/2026-017_001"
       ],
-      "retrievedAt": "2026-12-18T11:29:23.016Z",
+      "retrievedAt": "2026-12-19T10:54:20.684Z",
       "retrievalMethod": "BOSA e-Procurement Search API",
       "noticeUrl": "https://www.publicprocurement.be/publication-workspaces/3ba2bc0a-ad4e-43ad-87bc-298dc54d8490/general",
       "documentsUrl": "https://www.publicprocurement.be/publication-workspaces/3ba2bc0a-ad4e-43ad-87bc-298dc54d8490/documents",
@@ -1031,8 +943,8 @@
         "WoonAnker",
         "71221000",
         "Diensten door architectenbureaus voor gebouwen",
-        "Services d'architecte pour les bâtiments",
         "Dienstleistungen von Architekturbüros bei Gebäuden",
+        "Services d'architecte pour les bâtiments",
         "Architectural services for buildings"
       ],
       "firstSeenAt": "2026-12-16T01:24:21.458Z"
@@ -1049,7 +961,7 @@
       "publicationReferenceNumbersBDA": [
         "PPP0II-334/6117/2026028_001"
       ],
-      "retrievedAt": "2026-12-18T11:29:23.016Z",
+      "retrievedAt": "2026-12-19T10:54:20.684Z",
       "retrievalMethod": "BOSA e-Procurement Search API",
       "noticeUrl": "https://www.publicprocurement.be/publication-workspaces/6ab83333-56e7-4474-a41c-26a6182688de/general",
       "documentsUrl": "https://www.publicprocurement.be/publication-workspaces/6ab83333-56e7-4474-a41c-26a6182688de/documents",
@@ -1098,13 +1010,13 @@
         "71221000",
         "71000000",
         "Diensten door architectenbureaus voor gebouwen",
-        "Services d'architecte pour les bâtiments",
         "Dienstleistungen von Architekturbüros bei Gebäuden",
+        "Services d'architecte pour les bâtiments",
         "Architectural services for buildings",
-        "Architectural, construction, engineering and inspection services",
-        "Dienstleistungen von Architektur-, Konstruktions- und Ingenieurbüros und Prüfstellen",
         "Services d'architecture, services de construction, services d'ingénierie et services d'inspection",
-        "Dienstverlening op het gebied van architectuur, bouwkunde, civiele techniek en inspectie"
+        "Dienstverlening op het gebied van architectuur, bouwkunde, civiele techniek en inspectie",
+        "Architectural, construction, engineering and inspection services",
+        "Dienstleistungen von Architektur-, Konstruktions- und Ingenieurbüros und Prüfstellen"
       ],
       "firstSeenAt": "2026-12-14T23:00:41.680Z"
     },
@@ -1120,7 +1032,7 @@
       "publicationReferenceNumbersBDA": [
         "PPP06G-2492/6273/AD/OL/VERKOOPKERK/2026/54_001"
       ],
-      "retrievedAt": "2026-12-18T11:29:23.016Z",
+      "retrievedAt": "2026-12-19T10:54:20.684Z",
       "retrievalMethod": "BOSA e-Procurement Search API",
       "noticeUrl": "https://www.publicprocurement.be/publication-workspaces/44596145-b9bd-4d54-88f3-bd608bd3e2ab/general",
       "documentsUrl": "https://www.publicprocurement.be/publication-workspaces/44596145-b9bd-4d54-88f3-bd608bd3e2ab/documents",
@@ -1167,9 +1079,9 @@
         "Merchtem",
         "71241000",
         "Haalbaarheidsstudie, adviesverlening, analyse",
-        "Études de faisabilité, service de conseil, analyse",
+        "Feasibility study, advisory service, analysis",
         "Durchführbarkeitsstudie, Beratung, Analyse",
-        "Feasibility study, advisory service, analysis"
+        "Études de faisabilité, service de conseil, analyse"
       ],
       "firstSeenAt": "2026-12-11T23:47:44.845Z"
     },
@@ -1185,7 +1097,7 @@
       "publicationReferenceNumbersBDA": [
         "2026/642/DMD/juridische zaken/RR_pub01"
       ],
-      "retrievedAt": "2026-12-18T11:29:23.016Z",
+      "retrievedAt": "2026-12-19T10:54:20.684Z",
       "retrievalMethod": "BOSA e-Procurement Search API",
       "noticeUrl": "https://www.publicprocurement.be/publication-workspaces/e851532b-c902-445d-a1b5-b7dc3a4525ce/general",
       "documentsUrl": "https://www.publicprocurement.be/publication-workspaces/e851532b-c902-445d-a1b5-b7dc3a4525ce/documents",
@@ -1207,11 +1119,11 @@
       "procedure": "Procedure negociee",
       "cpv": [
         "71241000",
-        "71410000",
         "71240000",
+        "71242000",
         "71243000",
         "71246000",
-        "71242000"
+        "71410000"
       ],
       "contractNatures": [
         "SERVICES"
@@ -1236,35 +1148,35 @@
         "Aanstellen van een multidisciplinair studieteam voor de uitvoering van ontwerpend onderzoek naar de neven- en/of herbestemming van acht parochiekerken op het grondgebied van Dendermonde",
         "Dendermonde",
         "71241000",
-        "71410000",
         "71240000",
+        "71242000",
         "71243000",
         "71246000",
-        "71242000",
+        "71410000",
         "Haalbaarheidsstudie, adviesverlening, analyse",
-        "Études de faisabilité, service de conseil, analyse",
-        "Durchführbarkeitsstudie, Beratung, Analyse",
         "Feasibility study, advisory service, analysis",
-        "Stedenbouw",
+        "Durchführbarkeitsstudie, Beratung, Analyse",
+        "Études de faisabilité, service de conseil, analyse",
+        "Architectural, engineering and planning services",
+        "Dienstleistungen von Architektur- und Ingenieurbüros sowie planungsbezogene Leistungen",
+        "Services d'architecture, d'ingénierie et de planification",
+        "Dienstverlening op het gebied van architectuur, bouwkunde en planning",
+        "Entwurf und Gestaltung, Kostenschätzung",
+        "Project- en ontwerpvoorbereiding, kostenraming",
+        "Préparation du projet et de la conception, estimation des coûts",
+        "Project and design preparation, estimation of costs",
+        "Planentwürfe (Systeme und Integration)",
+        "Ontwerpplannen (systemen en integratie)",
+        "Draft plans (systems and integration)",
+        "Projets de plans (systémes et intégration)",
+        "Determining and listing of quantities in construction",
+        "Détermination et listage des quantités nécessaires à la construction",
+        "Bepalen en opsommen van hoeveelheden in de bouw",
+        "Festlegung und Aufstellung der für den Bau benötigten Mengen",
         "Urban planning services",
         "Stadtplanung",
         "Services d'urbanisme",
-        "Services d'architecture, d'ingénierie et de planification",
-        "Dienstverlening op het gebied van architectuur, bouwkunde en planning",
-        "Architectural, engineering and planning services",
-        "Dienstleistungen von Architektur- und Ingenieurbüros sowie planungsbezogene Leistungen",
-        "Draft plans (systems and integration)",
-        "Planentwürfe (Systeme und Integration)",
-        "Ontwerpplannen (systemen en integratie)",
-        "Projets de plans (systémes et intégration)",
-        "Bepalen en opsommen van hoeveelheden in de bouw",
-        "Détermination et listage des quantités nécessaires à la construction",
-        "Determining and listing of quantities in construction",
-        "Festlegung und Aufstellung der für den Bau benötigten Mengen",
-        "Préparation du projet et de la conception, estimation des coûts",
-        "Project and design preparation, estimation of costs",
-        "Project- en ontwerpvoorbereiding, kostenraming",
-        "Entwurf und Gestaltung, Kostenschätzung"
+        "Stedenbouw"
       ],
       "firstSeenAt": "2026-12-11T23:47:44.845Z"
     },
@@ -1280,7 +1192,7 @@
       "publicationReferenceNumbersBDA": [
         "12294_pub01"
       ],
-      "retrievedAt": "2026-12-18T11:29:23.016Z",
+      "retrievedAt": "2026-12-19T10:54:20.684Z",
       "retrievalMethod": "BOSA e-Procurement Search API",
       "noticeUrl": "https://www.publicprocurement.be/publication-workspaces/23b8c885-354b-46e0-b580-48262d2ef961/general",
       "documentsUrl": "https://www.publicprocurement.be/publication-workspaces/23b8c885-354b-46e0-b580-48262d2ef961/documents",
@@ -1328,14 +1240,14 @@
         "CPAS Bruxelles",
         "71000000",
         "71200000",
-        "Architectural, construction, engineering and inspection services",
-        "Dienstleistungen von Architektur-, Konstruktions- und Ingenieurbüros und Prüfstellen",
         "Services d'architecture, services de construction, services d'ingénierie et services d'inspection",
+        "Architectural, construction, engineering and inspection services",
         "Dienstverlening op het gebied van architectuur, bouwkunde, civiele techniek en inspectie",
-        "Services d'architecture",
-        "Architectural and related services",
+        "Dienstleistungen von Architektur-, Konstruktions- und Ingenieurbüros und Prüfstellen",
         "Dienstverlening op het gebied van architectuur en dergelijke",
-        "Dienstleistungen von Architekturbüros"
+        "Dienstleistungen von Architekturbüros",
+        "Architectural and related services",
+        "Services d'architecture"
       ],
       "firstSeenAt": "2026-12-10T21:04:08.959Z"
     },
@@ -1351,7 +1263,7 @@
       "publicationReferenceNumbersBDA": [
         "PPP00M-5513/6459/26/371_001"
       ],
-      "retrievedAt": "2026-12-18T11:29:23.016Z",
+      "retrievedAt": "2026-12-19T10:54:20.684Z",
       "retrievalMethod": "BOSA e-Procurement Search API",
       "noticeUrl": "https://www.publicprocurement.be/publication-workspaces/930bee49-4199-4842-ba33-336a067e3e80/general",
       "documentsUrl": "https://www.publicprocurement.be/publication-workspaces/930bee49-4199-4842-ba33-336a067e3e80/documents",
@@ -1398,8 +1310,8 @@
         "Maasmechelen",
         "71221000",
         "Diensten door architectenbureaus voor gebouwen",
-        "Services d'architecte pour les bâtiments",
         "Dienstleistungen von Architekturbüros bei Gebäuden",
+        "Services d'architecte pour les bâtiments",
         "Architectural services for buildings"
       ],
       "firstSeenAt": "2026-12-10T21:04:08.959Z"
@@ -1416,7 +1328,7 @@
       "publicationReferenceNumbersBDA": [
         "PPP0R1-165/6147/WP4603-BOUW_001"
       ],
-      "retrievedAt": "2026-12-18T11:29:23.016Z",
+      "retrievedAt": "2026-12-19T10:54:20.684Z",
       "retrievalMethod": "BOSA e-Procurement Search API",
       "noticeUrl": "https://www.publicprocurement.be/publication-workspaces/bf07f458-4726-487f-a0e4-cc1baa6821f0/general",
       "documentsUrl": "https://www.publicprocurement.be/publication-workspaces/bf07f458-4726-487f-a0e4-cc1baa6821f0/documents",
@@ -1462,10 +1374,10 @@
         "vervangen en/of renoveren van +/-10 sociale huurwoningen in Avekapelle (Veurne)",
         "Woonmaatschappij IJzer & Zee",
         "71200000",
-        "Services d'architecture",
-        "Architectural and related services",
         "Dienstverlening op het gebied van architectuur en dergelijke",
-        "Dienstleistungen von Architekturbüros"
+        "Dienstleistungen von Architekturbüros",
+        "Architectural and related services",
+        "Services d'architecture"
       ],
       "firstSeenAt": "2026-12-08T16:56:49.779Z"
     },
@@ -1481,7 +1393,7 @@
       "publicationReferenceNumbersBDA": [
         "PPP088-2275/6532/2026/OD_02/STAD_001"
       ],
-      "retrievedAt": "2026-12-18T11:29:23.016Z",
+      "retrievedAt": "2026-12-19T10:54:20.684Z",
       "retrievalMethod": "BOSA e-Procurement Search API",
       "noticeUrl": "https://www.publicprocurement.be/publication-workspaces/8e6b62d4-46d8-4d69-8d15-cb710de0f6f9/general",
       "documentsUrl": "https://www.publicprocurement.be/publication-workspaces/8e6b62d4-46d8-4d69-8d15-cb710de0f6f9/documents",
@@ -1527,10 +1439,10 @@
         "Aanstellen ontwerper nieuwbouw OC en jeugdlokalen Voormezele - Ieper",
         "Ieper",
         "71200000",
-        "Services d'architecture",
-        "Architectural and related services",
         "Dienstverlening op het gebied van architectuur en dergelijke",
-        "Dienstleistungen von Architekturbüros"
+        "Dienstleistungen von Architekturbüros",
+        "Architectural and related services",
+        "Services d'architecture"
       ],
       "firstSeenAt": "2026-12-08T16:56:49.779Z"
     },
@@ -1546,7 +1458,7 @@
       "publicationReferenceNumbersBDA": [
         "2026-012/01_pub01"
       ],
-      "retrievedAt": "2026-12-18T11:29:23.016Z",
+      "retrievedAt": "2026-12-19T10:54:20.684Z",
       "retrievalMethod": "BOSA e-Procurement Search API",
       "noticeUrl": "https://www.publicprocurement.be/publication-workspaces/c116b645-8f69-452e-a35f-e55671490eaf/general",
       "documentsUrl": "https://www.publicprocurement.be/publication-workspaces/c116b645-8f69-452e-a35f-e55671490eaf/documents",
@@ -1592,10 +1504,10 @@
         "Aanstelling van een architect voor de afbraak en heropbouw van een werkplaats",
         "onderwijscentrum Bokrijk",
         "71200000",
-        "Services d'architecture",
-        "Architectural and related services",
         "Dienstverlening op het gebied van architectuur en dergelijke",
-        "Dienstleistungen von Architekturbüros"
+        "Dienstleistungen von Architekturbüros",
+        "Architectural and related services",
+        "Services d'architecture"
       ],
       "firstSeenAt": "2026-12-07T17:20:19.554Z"
     },
@@ -1611,7 +1523,7 @@
       "publicationReferenceNumbersBDA": [
         "2026-49-OD_pub01"
       ],
-      "retrievedAt": "2026-12-18T11:29:23.016Z",
+      "retrievedAt": "2026-12-19T10:54:20.684Z",
       "retrievalMethod": "BOSA e-Procurement Search API",
       "noticeUrl": "https://www.publicprocurement.be/publication-workspaces/ee0e9c8c-3c83-422b-a44d-ba57795ed070/general",
       "documentsUrl": "https://www.publicprocurement.be/publication-workspaces/ee0e9c8c-3c83-422b-a44d-ba57795ed070/documents",
@@ -1657,10 +1569,10 @@
         "Ontwerp wegeniswerken in de Lange Lostraat tussen de Diestsesteenweg tot en met het kruispunt met de Koning Albertlaan-Panoramalaan - Aanstellen ontwerper",
         "Leuven",
         "71220000",
-        "Services de création architecturale",
-        "Architekturentwurf",
         "Maken van bouwkundige ontwerpen",
-        "Architectural design services"
+        "Architectural design services",
+        "Services de création architecturale",
+        "Architekturentwurf"
       ],
       "firstSeenAt": "2026-12-03T05:20:51.233Z"
     },
@@ -1677,7 +1589,7 @@
       "publicationReferenceNumbersBDA": [
         "PPP0KO-928/6394/WHA/2026/078_001"
       ],
-      "retrievedAt": "2026-12-18T11:29:23.016Z",
+      "retrievedAt": "2026-12-19T10:54:20.684Z",
       "retrievalMethod": "BOSA e-Procurement Search API",
       "noticeUrl": "https://www.publicprocurement.be/publication-workspaces/83cc75b0-9fa0-4c00-a2ef-e8b8a1850edf/general",
       "documentsUrl": "https://www.publicprocurement.be/publication-workspaces/83cc75b0-9fa0-4c00-a2ef-e8b8a1850edf/documents",
@@ -1709,7 +1621,7 @@
       "publishedAt": "2026-12-01",
       "deadline": "2027-01-08",
       "status": "Avis BOSA reel",
-      "risk": "Faible",
+      "risk": "Moyen",
       "matchBase": 82,
       "summary": "Voorwerp van deze diensten: ontwerpopdracht voor de renovatie van de binnenafwerking en de technieken van 4 appartementsgebouwen, inclusief asbestverwijdering.  Toelichting: deze opdracht betreft een volledige ontwerpopdracht met inbegrip van alle berekeningen, studies, opmaak (detail)plannen, raming, bestek en meetstaat. • Het verwijderen van alle asbesthoudende materialen in het gebouw. • Het vernieuwen van opwekking en warmtedistributie en afgifte en het vernieuwen van sanitaire toe- en afvoeren. • Het conform stellen van de elektrische installatie. • Het vernieuwen van de keukens en badkamers volgens voorschriften van Woonhaven. • Het vernieuwen van de binnenafwerkingen (vloerbekledingen, schilderwerken, …) • Het plaatsen van ventilatiesysteem type C (afvoer).  Dit omvat ook :   • het bijstaan van de aanbestedende overheid bij de procedures voor het verkrijgen van vergunningen, indien dit nodig zou blijken; • desgevallend het opmaken van aanvraagdocumenten voor premies/subsidies die kunnen worden verkregen in het kader van dit project; • de coördinatie van de studies en contacten met de verschillende nutsmaatschappijen in verband met de aansluitingen die in de gebouwen moeten uitgevoerd worden; • opmaken van het gemotiveerd analyserapport van de gunning of niet,  • de leiding en de controle van de werken; • het budgetbeheer en de planning; • de coördinatieplanning van de beslissingen, toelatingen, vergunningen, van de studie- en uitvoeringstaken zowel voorbereidend als op de werf van alle tussenkomende partijen, de beslissende overheden, de ontwerpers, raadgevers, aannemers, leveranciers, • de formaliteiten voor de voorlopige en definitieve opleveringen van de werken en installaties; • het opmaken van alle documenten en formulieren en het bijstaan van de aanbestedende overheid bij de aanvraagprocedures voor subsidies; • het bijstaan van de aanbestedende overheid op de verschillende informatiesessies en burgerparticipatiesessies ; • Het zoeken naar budgetbesparingen in alle fasen van het project wanneer de aanbestedende overheid daarom vraagt. De inschrijvende architect neemt de rol van architect-coördinator op zich en de architect is de projectleider. Hij vertegenwoordigt het geïntegreerd multidisciplinair ontwerpteam ten aanzien van de Aanbestedende overheid. Donnees issues de BOSA e-Procurement. Montants travaux et honoraires non transmis par la recherche publique: a determiner.",
       "keywords": [
@@ -1725,14 +1637,14 @@
         "Woonhaven Antwerpen cvba",
         "71000000",
         "71200000",
-        "Architectural, construction, engineering and inspection services",
-        "Dienstleistungen von Architektur-, Konstruktions- und Ingenieurbüros und Prüfstellen",
         "Services d'architecture, services de construction, services d'ingénierie et services d'inspection",
+        "Architectural, construction, engineering and inspection services",
         "Dienstverlening op het gebied van architectuur, bouwkunde, civiele techniek en inspectie",
-        "Services d'architecture",
-        "Architectural and related services",
+        "Dienstleistungen von Architektur-, Konstruktions- und Ingenieurbüros und Prüfstellen",
         "Dienstverlening op het gebied van architectuur en dergelijke",
-        "Dienstleistungen von Architekturbüros"
+        "Dienstleistungen von Architekturbüros",
+        "Architectural and related services",
+        "Services d'architecture"
       ],
       "firstSeenAt": "2026-11-23T16:14:21.450Z"
     },
@@ -1749,7 +1661,7 @@
       "publicationReferenceNumbersBDA": [
         "PPP08X-1126/6112/2026941_001"
       ],
-      "retrievedAt": "2026-12-18T11:29:23.016Z",
+      "retrievedAt": "2026-12-19T10:54:20.684Z",
       "retrievalMethod": "BOSA e-Procurement Search API",
       "noticeUrl": "https://www.publicprocurement.be/publication-workspaces/eb2e8dd3-ce00-45d3-b101-52153ad9d6da/general",
       "documentsUrl": "https://www.publicprocurement.be/publication-workspaces/eb2e8dd3-ce00-45d3-b101-52153ad9d6da/documents",
@@ -1795,10 +1707,10 @@
         "Marché de services relatifs à l’élaboration d’un schéma de développement communal global conformément à la législation relative à l’aménagement du territoire",
         "Quévy",
         "71410000",
-        "Stedenbouw",
         "Urban planning services",
         "Stadtplanung",
-        "Services d'urbanisme"
+        "Services d'urbanisme",
+        "Stedenbouw"
       ],
       "firstSeenAt": "2026-11-20T14:11:34.176Z"
     },
@@ -1814,7 +1726,7 @@
       "publicationReferenceNumbersBDA": [
         "2026-Auteur de projet Annexes Halles_pub01"
       ],
-      "retrievedAt": "2026-12-18T11:29:23.016Z",
+      "retrievedAt": "2026-12-19T10:54:20.684Z",
       "retrievalMethod": "BOSA e-Procurement Search API",
       "noticeUrl": "https://www.publicprocurement.be/publication-workspaces/39a84539-4680-400a-8b15-7a5eeb08e870/general",
       "documentsUrl": "https://www.publicprocurement.be/publication-workspaces/39a84539-4680-400a-8b15-7a5eeb08e870/documents",
@@ -1860,10 +1772,10 @@
         "SCHAERBEEK- Les Halles de Schaerbeek - Projet de rénovation et réaménagement des annexes - Marché conjoint de service pour la désignation d’un auteur de projet chargé des études et du suivi d’exécution des travaux",
         "Halles de Schaerbeek",
         "71200000",
-        "Services d'architecture",
-        "Architectural and related services",
         "Dienstverlening op het gebied van architectuur en dergelijke",
-        "Dienstleistungen von Architekturbüros"
+        "Dienstleistungen von Architekturbüros",
+        "Architectural and related services",
+        "Services d'architecture"
       ],
       "firstSeenAt": "2026-11-20T14:11:34.176Z"
     },
@@ -1879,7 +1791,7 @@
       "publicationReferenceNumbersBDA": [
         "PPP0KI-1453/6129/FM/2026/065_001"
       ],
-      "retrievedAt": "2026-12-18T11:29:23.016Z",
+      "retrievedAt": "2026-12-19T10:54:20.684Z",
       "retrievalMethod": "BOSA e-Procurement Search API",
       "noticeUrl": "https://www.publicprocurement.be/publication-workspaces/4a95ce88-8ea1-4213-b784-60622f267178/general",
       "documentsUrl": "https://www.publicprocurement.be/publication-workspaces/4a95ce88-8ea1-4213-b784-60622f267178/documents",
@@ -1901,16 +1813,16 @@
       "procedure": "Procedure negociee",
       "cpv": [
         "71200000",
-        "71240000",
-        "71410000",
         "71421000",
-        "71241000",
-        "71250000",
         "71420000",
+        "71241000",
+        "71410000",
         "71000000",
-        "71400000",
+        "79311000",
+        "71250000",
         "71222000",
-        "79311000"
+        "71400000",
+        "71240000"
       ],
       "contractNatures": [
         "SERVICES"
@@ -1935,60 +1847,60 @@
         "Campus Heiveld - Masterplan: studieopdracht",
         "OCMW Gent",
         "71200000",
-        "71240000",
-        "71410000",
         "71421000",
-        "71241000",
-        "71250000",
         "71420000",
+        "71241000",
+        "71410000",
         "71000000",
-        "71400000",
-        "71222000",
         "79311000",
-        "Services d'architecture",
-        "Architectural and related services",
+        "71250000",
+        "71222000",
+        "71400000",
+        "71240000",
         "Dienstverlening op het gebied van architectuur en dergelijke",
         "Dienstleistungen von Architekturbüros",
-        "Services d'architecture, d'ingénierie et de planification",
-        "Dienstverlening op het gebied van architectuur, bouwkunde en planning",
-        "Architectural, engineering and planning services",
-        "Dienstleistungen von Architektur- und Ingenieurbüros sowie planungsbezogene Leistungen",
-        "Stedenbouw",
+        "Architectural and related services",
+        "Services d'architecture",
+        "Landschaps- en tuinaanlegdiensten",
+        "Services d'architecture des jardins",
+        "Landscape gardening services",
+        "Landschaftsgärtnerische Gestaltung",
+        "Landschaftsgestaltung",
+        "Landschapsarchitectuurdiensten",
+        "Landscape architectural services",
+        "Services d'architecture paysagère",
+        "Haalbaarheidsstudie, adviesverlening, analyse",
+        "Feasibility study, advisory service, analysis",
+        "Durchführbarkeitsstudie, Beratung, Analyse",
+        "Études de faisabilité, service de conseil, analyse",
         "Urban planning services",
         "Stadtplanung",
         "Services d'urbanisme",
-        "Landscape gardening services",
-        "Landschaftsgärtnerische Gestaltung",
-        "Landschaps- en tuinaanlegdiensten",
-        "Services d'architecture des jardins",
-        "Haalbaarheidsstudie, adviesverlening, analyse",
-        "Études de faisabilité, service de conseil, analyse",
-        "Durchführbarkeitsstudie, Beratung, Analyse",
-        "Feasibility study, advisory service, analysis",
+        "Stedenbouw",
+        "Services d'architecture, services de construction, services d'ingénierie et services d'inspection",
+        "Architectural, construction, engineering and inspection services",
+        "Dienstverlening op het gebied van architectuur, bouwkunde, civiele techniek en inspectie",
+        "Dienstleistungen von Architektur-, Konstruktions- und Ingenieurbüros und Prüfstellen",
+        "Services d'études",
+        "Survey services",
+        "Umfragen",
+        "Uitvoeren van studies",
+        "Architectural, engineering and surveying services",
         "Dienstverlening van architecten en bouwkundigen, en controles",
         "Services d'architecture, d'ingénierie et de métrage",
         "Dienstleistungen von Architektur- und Ingenieurbüros sowie Vermessungsdienste",
-        "Architectural, engineering and surveying services",
-        "Landscape architectural services",
-        "Services d'architecture paysagère",
-        "Landschapsarchitectuurdiensten",
-        "Landschaftsgestaltung",
-        "Architectural, construction, engineering and inspection services",
-        "Dienstleistungen von Architektur-, Konstruktions- und Ingenieurbüros und Prüfstellen",
-        "Services d'architecture, services de construction, services d'ingénierie et services d'inspection",
-        "Dienstverlening op het gebied van architectuur, bouwkunde, civiele techniek en inspectie",
-        "Services d'urbanisme et d'architecture paysagère",
+        "Dienstleistungen von Architekturbüros bei Freianlagen",
+        "Architectural services for outdoor areas",
+        "Diensten door architectenbureaus voor buitenvoorzieningen",
+        "Services d'architecte pour la conception d'ouvrages extérieurs",
         "Dienstverlening op het gebied van stedenbouw en landschapsarchitectuur",
         "Stadtplanung und Landschaftsgestaltung",
         "Urban planning and landscape architectural services",
-        "Diensten door architectenbureaus voor buitenvoorzieningen",
-        "Services d'architecte pour la conception d'ouvrages extérieurs",
-        "Dienstleistungen von Architekturbüros bei Freianlagen",
-        "Architectural services for outdoor areas",
-        "Uitvoeren van studies",
-        "Umfragen",
-        "Services d'études",
-        "Survey services"
+        "Services d'urbanisme et d'architecture paysagère",
+        "Architectural, engineering and planning services",
+        "Dienstleistungen von Architektur- und Ingenieurbüros sowie planungsbezogene Leistungen",
+        "Services d'architecture, d'ingénierie et de planification",
+        "Dienstverlening op het gebied van architectuur, bouwkunde en planning"
       ],
       "firstSeenAt": "2026-11-14T12:20:19.643Z"
     },
@@ -2004,7 +1916,7 @@
       "publicationReferenceNumbersBDA": [
         "PPP0HR-1423/6053/2026008_001"
       ],
-      "retrievedAt": "2026-12-18T11:29:23.016Z",
+      "retrievedAt": "2026-12-19T10:54:20.684Z",
       "retrievalMethod": "BOSA e-Procurement Search API",
       "noticeUrl": "https://www.publicprocurement.be/publication-workspaces/143c3b29-0ad4-4149-ba84-67c8d9602dcb/general",
       "documentsUrl": "https://www.publicprocurement.be/publication-workspaces/143c3b29-0ad4-4149-ba84-67c8d9602dcb/documents",
@@ -2052,14 +1964,14 @@
         "Scholengroep 16 Midden Limburg",
         "71000000",
         "71200000",
-        "Architectural, construction, engineering and inspection services",
-        "Dienstleistungen von Architektur-, Konstruktions- und Ingenieurbüros und Prüfstellen",
         "Services d'architecture, services de construction, services d'ingénierie et services d'inspection",
         "Dienstverlening op het gebied van architectuur, bouwkunde, civiele techniek en inspectie",
-        "Services d'architecture",
-        "Architectural and related services",
+        "Architectural, construction, engineering and inspection services",
+        "Dienstleistungen von Architektur-, Konstruktions- und Ingenieurbüros und Prüfstellen",
         "Dienstverlening op het gebied van architectuur en dergelijke",
-        "Dienstleistungen von Architekturbüros"
+        "Dienstleistungen von Architekturbüros",
+        "Architectural and related services",
+        "Services d'architecture"
       ],
       "firstSeenAt": "2026-11-13T13:15:39.735Z"
     },
@@ -2075,7 +1987,7 @@
       "publicationReferenceNumbersBDA": [
         "2026040_pub01"
       ],
-      "retrievedAt": "2026-12-18T11:29:23.016Z",
+      "retrievedAt": "2026-12-19T10:54:20.684Z",
       "retrievalMethod": "BOSA e-Procurement Search API",
       "noticeUrl": "https://www.publicprocurement.be/publication-workspaces/4b769a8c-55e3-4145-a1f6-75cd1ab52a76/general",
       "documentsUrl": "https://www.publicprocurement.be/publication-workspaces/4b769a8c-55e3-4145-a1f6-75cd1ab52a76/documents",
@@ -2120,10 +2032,10 @@
         "Design&Build: herinrichting van de inkomsites en het bezoekerscentrum van Bokrijk",
         "vzw Het Domein Bokrijk",
         "45000000",
-        "Bouwwerkzaamheden",
+        "Bauarbeiten",
         "Travaux de construction",
-        "Construction work",
-        "Bauarbeiten"
+        "Bouwwerkzaamheden",
+        "Construction work"
       ],
       "firstSeenAt": "2026-12-17T11:48:35.348Z"
     },
@@ -2140,7 +2052,7 @@
       "publicationReferenceNumbersBDA": [
         "ERF-26-25_pub01"
       ],
-      "retrievedAt": "2026-12-18T11:29:23.016Z",
+      "retrievedAt": "2026-12-19T10:54:20.684Z",
       "retrievalMethod": "BOSA e-Procurement Search API",
       "noticeUrl": "https://www.publicprocurement.be/publication-workspaces/5bef1688-c50e-4e8f-a8b1-5052bfa8949b/general",
       "documentsUrl": "https://www.publicprocurement.be/publication-workspaces/5bef1688-c50e-4e8f-a8b1-5052bfa8949b/documents",
@@ -2184,10 +2096,10 @@
         "Studieopdracht restauratie, herbestemming en haalbaarheidsstudie zuidvleugel Oud Gasthuis Asse",
         "Erfgoedstichting Vlaams-Brabant SON",
         "71000000",
-        "Architectural, construction, engineering and inspection services",
-        "Dienstleistungen von Architektur-, Konstruktions- und Ingenieurbüros und Prüfstellen",
         "Services d'architecture, services de construction, services d'ingénierie et services d'inspection",
-        "Dienstverlening op het gebied van architectuur, bouwkunde, civiele techniek en inspectie"
+        "Architectural, construction, engineering and inspection services",
+        "Dienstverlening op het gebied van architectuur, bouwkunde, civiele techniek en inspectie",
+        "Dienstleistungen von Architektur-, Konstruktions- und Ingenieurbüros und Prüfstellen"
       ],
       "firstSeenAt": "2026-12-07T17:20:19.554Z"
     },
@@ -2203,7 +2115,7 @@
       "publicationReferenceNumbersBDA": [
         "PPP0LF-6048/6285/DI/A/26/1198_001"
       ],
-      "retrievedAt": "2026-12-18T11:29:23.016Z",
+      "retrievedAt": "2026-12-19T10:54:20.684Z",
       "retrievalMethod": "BOSA e-Procurement Search API",
       "noticeUrl": "https://www.publicprocurement.be/publication-workspaces/2307a8eb-3008-4d5c-aec3-863c048d7dfd/general",
       "documentsUrl": "https://www.publicprocurement.be/publication-workspaces/2307a8eb-3008-4d5c-aec3-863c048d7dfd/documents",
@@ -2248,10 +2160,10 @@
         "Conception et réalisation d'un bâtiment universitaire pour la Faculté de Pharmacie",
         "Université Libre de Bruxelles",
         "45214300",
-        "Bouwwerkzaamheden voor school voor hoger onderwijs",
-        "Construction work for college buildings",
+        "Bauarbeiten für Hochschulen",
         "Construction d'établissements d'enseignement supérieur",
-        "Bauarbeiten für Hochschulen"
+        "Bouwwerkzaamheden voor school voor hoger onderwijs",
+        "Construction work for college buildings"
       ],
       "firstSeenAt": "2026-12-17T11:48:35.348Z"
     },
@@ -2267,7 +2179,7 @@
       "publicationReferenceNumbersBDA": [
         "PPP095-7189/6634/GO/50801/09254001/2026/7189/HU_001"
       ],
-      "retrievedAt": "2026-12-18T11:29:23.016Z",
+      "retrievedAt": "2026-12-19T10:54:20.684Z",
       "retrievalMethod": "BOSA e-Procurement Search API",
       "noticeUrl": "https://www.publicprocurement.be/publication-workspaces/0185087b-45bf-4aa9-8fed-c22819d1bd36/general",
       "documentsUrl": "https://www.publicprocurement.be/publication-workspaces/0185087b-45bf-4aa9-8fed-c22819d1bd36/documents",
@@ -2314,14 +2226,14 @@
         "GO! onderwijs van de Vlaamse Gemeenschap",
         "45000000",
         "45214200",
-        "Bouwwerkzaamheden",
-        "Travaux de construction",
-        "Construction work",
         "Bauarbeiten",
+        "Travaux de construction",
+        "Bouwwerkzaamheden",
+        "Construction work",
         "Travaux de construction de bâtiments scolaires",
+        "Bauarbeiten für Schulgebäude",
         "Schoolgebouwen",
-        "Construction work for school buildings",
-        "Bauarbeiten für Schulgebäude"
+        "Construction work for school buildings"
       ],
       "firstSeenAt": "2026-12-16T01:24:21.458Z"
     },
@@ -2338,7 +2250,7 @@
       "publicationReferenceNumbersBDA": [
         "PPS Herentals - Sportcomplex_pub01"
       ],
-      "retrievedAt": "2026-12-18T11:29:23.016Z",
+      "retrievedAt": "2026-12-19T10:54:20.684Z",
       "retrievalMethod": "BOSA e-Procurement Search API",
       "noticeUrl": "https://www.publicprocurement.be/publication-workspaces/989255cd-80ac-476c-90d7-debed589787b/general",
       "documentsUrl": "https://www.publicprocurement.be/publication-workspaces/989255cd-80ac-476c-90d7-debed589787b/documents",
@@ -2385,14 +2297,14 @@
         "Agentschap Sport Vlaanderen",
         "45212000",
         "45000000",
-        "Gebouwen voor vrijetijdsbesteding, sport, cultuur, logies en restaurant",
-        "Construction work for buildings relating to leisure, sports, culture, lodging and restaurants",
         "Travaux de construction de bâtiments destinés aux loisirs, aux sports, à la culture, à l'hébergement et de restaurants",
+        "Construction work for buildings relating to leisure, sports, culture, lodging and restaurants",
+        "Gebouwen voor vrijetijdsbesteding, sport, cultuur, logies en restaurant",
         "Bauarbeiten für Gebäude, die der Freizeitgestaltung, dem Sport, der Kultur, der Unterbringung und Verpflegung dienen",
-        "Bouwwerkzaamheden",
+        "Bauarbeiten",
         "Travaux de construction",
-        "Construction work",
-        "Bauarbeiten"
+        "Bouwwerkzaamheden",
+        "Construction work"
       ],
       "firstSeenAt": "2026-10-13T12:48:38.011Z"
     },
@@ -2411,7 +2323,7 @@
       "publicationReferenceNumbersBDA": [
         "RWT-2026/104_pub01"
       ],
-      "retrievedAt": "2026-12-18T11:29:23.016Z",
+      "retrievedAt": "2026-12-19T10:54:20.684Z",
       "retrievalMethod": "BOSA e-Procurement Search API",
       "noticeUrl": "https://www.publicprocurement.be/publication-workspaces/94578c7c-2258-4fb7-93c2-269809249e44/general",
       "documentsUrl": "https://www.publicprocurement.be/publication-workspaces/94578c7c-2258-4fb7-93c2-269809249e44/documents",
@@ -2456,10 +2368,10 @@
         "Conception et réalisation de travaux de rénovation énergétique (toiture + PV) pour le site ISSEP Liège",
         "BEFIN",
         "45000000",
-        "Bouwwerkzaamheden",
+        "Bauarbeiten",
         "Travaux de construction",
-        "Construction work",
-        "Bauarbeiten"
+        "Bouwwerkzaamheden",
+        "Construction work"
       ],
       "firstSeenAt": "2026-11-20T14:11:34.176Z"
     },
@@ -2475,13 +2387,13 @@
       "publicationReferenceNumbersBDA": [
         "WOV/INV/R42/1/U  – DWV-OTS-PPS-01_pub01"
       ],
-      "retrievedAt": "2026-12-18T11:29:23.016Z",
+      "retrievedAt": "2026-12-19T10:54:20.684Z",
       "retrievalMethod": "BOSA e-Procurement Search API",
       "noticeUrl": "https://www.publicprocurement.be/publication-workspaces/c3efe92f-2a11-44cb-b2a5-14e729f4e65f/general",
       "documentsUrl": "https://www.publicprocurement.be/publication-workspaces/c3efe92f-2a11-44cb-b2a5-14e729f4e65f/documents",
       "authenticatedUrl": "https://www.publicprocurement.be/supplier/enterprises/0/tendering-workspaces/publication-workspace-detail/c3efe92f-2a11-44cb-b2a5-14e729f4e65f",
       "authenticationMode": "BOSA supplier portal login",
-      "language": "NL/EN/FR",
+      "language": "EN/NL/FR",
       "title": "Projet DBFM \"Tangente Est de Saint-Nicolas",
       "buyer": "De Werkvennootschap NV van publiek recht",
       "buyerGroupId": "regions-provinces",
@@ -2497,9 +2409,9 @@
       "procedure": "Procedure negociee",
       "cpv": [
         "45200000",
-        "45220000",
         "45000000",
-        "45221000"
+        "45221000",
+        "45220000"
       ],
       "contractNatures": [
         "WORKS"
@@ -2515,7 +2427,7 @@
       "keywords": [
         "PPP / Developpement",
         "Flandre",
-        "NL/EN/FR",
+        "EN/NL/FR",
         "BOSA",
         "e-Procurement",
         "marches publics",
@@ -2523,25 +2435,25 @@
         "Projet DBFM \"Tangente Est de Saint-Nicolas",
         "De Werkvennootschap NV van publiek recht",
         "45200000",
-        "45220000",
         "45000000",
         "45221000",
+        "45220000",
+        "Travaux de construction complète ou partielle et travaux de génie civil",
         "Komplett- oder Teilbauleistungen im Hochbau sowie Tiefbauarbeiten",
         "Volledige of gedeeltelijke bouw- en civieltechnische werkzaamheden",
         "Works for complete or part construction and civil engineering work",
-        "Travaux de construction complète ou partielle et travaux de génie civil",
-        "Engineering works and construction works",
-        "Ouvrages d'art et de génie civil",
-        "Civieltechnische en bouwwerkzaamheden",
-        "Ingenieur- und Hochbauarbeiten",
-        "Bouwwerkzaamheden",
-        "Travaux de construction",
-        "Construction work",
         "Bauarbeiten",
-        "Bouwen van bruggen en tunnels, schachten en ondergrondse doorgangen",
-        "Bauarbeiten für Brücken, Tunnel, Schächte und Unterführungen",
+        "Travaux de construction",
+        "Bouwwerkzaamheden",
+        "Construction work",
+        "Construction work for bridges and tunnels, shafts and subways",
         "Travaux de construction de ponts et de tunnels, de puits et de passages souterrains",
-        "Construction work for bridges and tunnels, shafts and subways"
+        "Bauarbeiten für Brücken, Tunnel, Schächte und Unterführungen",
+        "Bouwen van bruggen en tunnels, schachten en ondergrondse doorgangen",
+        "Ouvrages d'art et de génie civil",
+        "Ingenieur- und Hochbauarbeiten",
+        "Engineering works and construction works",
+        "Civieltechnische en bouwwerkzaamheden"
       ],
       "firstSeenAt": "2026-12-14T23:00:41.680Z"
     },
@@ -2557,13 +2469,13 @@
       "publicationReferenceNumbersBDA": [
         "DWV-A8H-PPS-01_pub01"
       ],
-      "retrievedAt": "2026-12-18T11:29:23.016Z",
+      "retrievedAt": "2026-12-19T10:54:20.684Z",
       "retrievalMethod": "BOSA e-Procurement Search API",
       "noticeUrl": "https://www.publicprocurement.be/publication-workspaces/55fa4983-ecb8-42ab-a290-10efe5853616/general",
       "documentsUrl": "https://www.publicprocurement.be/publication-workspaces/55fa4983-ecb8-42ab-a290-10efe5853616/documents",
       "authenticatedUrl": "https://www.publicprocurement.be/supplier/enterprises/0/tendering-workspaces/publication-workspace-detail/55fa4983-ecb8-42ab-a290-10efe5853616",
       "authenticationMode": "BOSA supplier portal login",
-      "language": "NL/EN/FR",
+      "language": "EN/NL/FR",
       "title": "Projet DBFM \"A8 Hal\"",
       "buyer": "De Werkvennootschap NV van publiek recht",
       "buyerGroupId": "regions-provinces",
@@ -2597,7 +2509,7 @@
       "keywords": [
         "PPP / Developpement",
         "Flandre",
-        "NL/EN/FR",
+        "EN/NL/FR",
         "BOSA",
         "e-Procurement",
         "marches publics",
@@ -2608,22 +2520,22 @@
         "45000000",
         "45220000",
         "45221000",
+        "Travaux de construction complète ou partielle et travaux de génie civil",
         "Komplett- oder Teilbauleistungen im Hochbau sowie Tiefbauarbeiten",
         "Volledige of gedeeltelijke bouw- en civieltechnische werkzaamheden",
         "Works for complete or part construction and civil engineering work",
-        "Travaux de construction complète ou partielle et travaux de génie civil",
-        "Bouwwerkzaamheden",
-        "Travaux de construction",
-        "Construction work",
         "Bauarbeiten",
-        "Engineering works and construction works",
+        "Travaux de construction",
+        "Bouwwerkzaamheden",
+        "Construction work",
         "Ouvrages d'art et de génie civil",
-        "Civieltechnische en bouwwerkzaamheden",
         "Ingenieur- und Hochbauarbeiten",
-        "Bouwen van bruggen en tunnels, schachten en ondergrondse doorgangen",
-        "Bauarbeiten für Brücken, Tunnel, Schächte und Unterführungen",
+        "Engineering works and construction works",
+        "Civieltechnische en bouwwerkzaamheden",
+        "Construction work for bridges and tunnels, shafts and subways",
         "Travaux de construction de ponts et de tunnels, de puits et de passages souterrains",
-        "Construction work for bridges and tunnels, shafts and subways"
+        "Bauarbeiten für Brücken, Tunnel, Schächte und Unterführungen",
+        "Bouwen van bruggen en tunnels, schachten en ondergrondse doorgangen"
       ],
       "firstSeenAt": "2026-12-14T23:00:41.680Z"
     },
@@ -2639,7 +2551,7 @@
       "publicationReferenceNumbersBDA": [
         "PPP005-2636/6308/GEB_W_2025_006_001"
       ],
-      "retrievedAt": "2026-12-18T11:29:23.016Z",
+      "retrievedAt": "2026-12-19T10:54:20.684Z",
       "retrievalMethod": "BOSA e-Procurement Search API",
       "noticeUrl": "https://www.publicprocurement.be/publication-workspaces/a9927ce4-4737-4f6b-b875-32f2ff8a4dd4/general",
       "documentsUrl": "https://www.publicprocurement.be/publication-workspaces/a9927ce4-4737-4f6b-b875-32f2ff8a4dd4/documents",
@@ -2684,10 +2596,10 @@
         "Herinrichting Administratief Centrum",
         "Dendermonde",
         "45262700",
-        "Travaux de transformation de bâtiments",
         "Verbouwingswerkzaamheden",
         "Umbau von Gebäuden",
-        "Building alteration work"
+        "Building alteration work",
+        "Travaux de transformation de bâtiments"
       ],
       "firstSeenAt": "2026-12-10T21:04:08.959Z"
     },
@@ -2704,7 +2616,7 @@
       "publicationReferenceNumbersBDA": [
         "2026-concessie-podium_pub01"
       ],
-      "retrievedAt": "2026-12-18T11:29:23.016Z",
+      "retrievedAt": "2026-12-19T10:54:20.684Z",
       "retrievalMethod": "BOSA e-Procurement Search API",
       "noticeUrl": "https://www.publicprocurement.be/publication-workspaces/17a7f248-3033-4b52-9cb7-75443721eac8/general",
       "documentsUrl": "https://www.publicprocurement.be/publication-workspaces/17a7f248-3033-4b52-9cb7-75443721eac8/documents",
@@ -2726,8 +2638,8 @@
       "procedure": "Procedure ouverte",
       "cpv": [
         "92370000",
-        "71318100",
         "51314000",
+        "71318100",
         "51313000"
       ],
       "contractNatures": [
@@ -2751,25 +2663,25 @@
         "Concessie voor podiumtechnische dienstverlening",
         "Beerse",
         "92370000",
-        "71318100",
         "51314000",
+        "71318100",
         "51313000",
-        "Services prestés par les techniciens du son",
-        "Diensten van geluidstechnicus",
         "Dienstleistungen von Tontechnikern",
+        "Diensten van geluidstechnicus",
         "Sound technician",
-        "Diensten in verband met de uitvoering van verlichtings- en daglichtvoorzieningsprojecten",
+        "Services prestés par les techniciens du son",
+        "Installatie van video-uitrusting",
+        "Services d'installation de matériel vidéo",
+        "Installation services of video equipment",
+        "Installation von Videogeräten",
         "Services pour les techniques d'éclairage naturel et artificiel",
+        "Diensten in verband met de uitvoering van verlichtings- en daglichtvoorzieningsprojecten",
         "Dienstleistungen für Lichttechnik und Tageslichttechnik",
         "Artificial and natural lighting engineering services for buildings",
-        "Services d'installation de matériel vidéo",
-        "Installatie van video-uitrusting",
-        "Installation von Videogeräten",
-        "Installation services of video equipment",
-        "Installatie van audio-uitrusting",
+        "Services d'installation de matériel audio",
         "Installation von Audiogeräten",
-        "Installation services of sound equipment",
-        "Services d'installation de matériel audio"
+        "Installatie van audio-uitrusting",
+        "Installation services of sound equipment"
       ],
       "firstSeenAt": "2026-11-04T13:07:17.848Z"
     },
@@ -2785,7 +2697,7 @@
       "publicationReferenceNumbersBDA": [
         "RWT-2026/108_pub01"
       ],
-      "retrievedAt": "2026-12-18T11:29:23.016Z",
+      "retrievedAt": "2026-12-19T10:54:20.684Z",
       "retrievalMethod": "BOSA e-Procurement Search API",
       "noticeUrl": "https://www.publicprocurement.be/publication-workspaces/5076436a-ef21-42de-b3de-12e47eb59c12/general",
       "documentsUrl": "https://www.publicprocurement.be/publication-workspaces/5076436a-ef21-42de-b3de-12e47eb59c12/documents",
@@ -2830,10 +2742,10 @@
         "Conception et réalisation de travaux de placement de panneaux photovoltaïques sur un terrain adjacent à la Maison de repos « Le Chalon » de l’AIGT.",
         "BEFIN",
         "45310000",
-        "Installation von elektrischen Leitungen",
-        "Electrical installation work",
         "Aanleg van elektriciteit",
-        "Travaux d'équipement électrique"
+        "Travaux d'équipement électrique",
+        "Installation von elektrischen Leitungen",
+        "Electrical installation work"
       ],
       "firstSeenAt": "2026-12-09T19:10:02.991Z"
     },
@@ -2850,7 +2762,7 @@
       "publicationReferenceNumbersBDA": [
         "2026/01_pub01"
       ],
-      "retrievedAt": "2026-12-18T11:29:23.016Z",
+      "retrievedAt": "2026-12-19T10:54:20.684Z",
       "retrievalMethod": "BOSA e-Procurement Search API",
       "noticeUrl": "https://www.publicprocurement.be/publication-workspaces/b3fa9f21-a2b7-4693-b274-16c3d82617de/general",
       "documentsUrl": "https://www.publicprocurement.be/publication-workspaces/b3fa9f21-a2b7-4693-b274-16c3d82617de/documents",
@@ -2872,8 +2784,8 @@
       "procedure": "Procedure ouverte",
       "cpv": [
         "45000000",
-        "80600000",
-        "92600000"
+        "92600000",
+        "80600000"
       ],
       "contractNatures": [
         "SERVICES",
@@ -2897,20 +2809,20 @@
         "Conception, financement, construction, équipement, entretien et exploitation du Centre interzonal de maîtrise de la violence à VILLERS-LE-BOUILLET",
         "POLARIS - CENTRE INTERZONAL DE MAÎTRISE DE LA VIOLENCE",
         "45000000",
-        "80600000",
         "92600000",
-        "Bouwwerkzaamheden",
-        "Travaux de construction",
-        "Construction work",
+        "80600000",
         "Bauarbeiten",
-        "Schulung für Verteidigungsgüter und Sicherheitsausrüstung",
+        "Travaux de construction",
+        "Bouwwerkzaamheden",
+        "Construction work",
+        "Services sportifs",
+        "Sportdiensten",
+        "Sporting services",
+        "Dienstleistungen im Sport",
         "Training services in defence and security materials",
         "Services de formation dans le domaine des équipements militaires et de sécurité",
         "Opleidingsdiensten voor defensie- en veiligheidsmaterieel",
-        "Sporting services",
-        "Services sportifs",
-        "Dienstleistungen im Sport",
-        "Sportdiensten"
+        "Schulung für Verteidigungsgüter und Sicherheitsausrüstung"
       ],
       "firstSeenAt": "2026-11-18T14:21:29.206Z"
     },
@@ -2927,13 +2839,13 @@
       "publicationReferenceNumbersBDA": [
         "TO/INV/RUP/4 – DWV-TLP.RPL-PPS-01_pub01"
       ],
-      "retrievedAt": "2026-12-18T11:29:23.016Z",
+      "retrievedAt": "2026-12-19T10:54:20.684Z",
       "retrievalMethod": "BOSA e-Procurement Search API",
       "noticeUrl": "https://www.publicprocurement.be/publication-workspaces/f8858f6b-8214-41eb-a55b-659cf85ec150/general",
       "documentsUrl": "https://www.publicprocurement.be/publication-workspaces/f8858f6b-8214-41eb-a55b-659cf85ec150/documents",
       "authenticatedUrl": "https://www.publicprocurement.be/supplier/enterprises/0/tendering-workspaces/publication-workspace-detail/f8858f6b-8214-41eb-a55b-659cf85ec150",
       "authenticationMode": "BOSA supplier portal login",
-      "language": "NL/EN/FR",
+      "language": "EN/NL/FR",
       "title": "Contrat DBFM relatif à la rénovation intégrale du tunnel du Rupel",
       "buyer": "De Werkvennootschap NV van publiek recht",
       "buyerGroupId": "regions-provinces",
@@ -2965,7 +2877,7 @@
       "keywords": [
         "PPP / Developpement",
         "Flandre",
-        "NL/EN/FR",
+        "EN/NL/FR",
         "BOSA",
         "e-Procurement",
         "marches publics",
@@ -2974,14 +2886,14 @@
         "De Werkvennootschap NV van publiek recht",
         "45000000",
         "45221247",
-        "Bouwwerkzaamheden",
-        "Travaux de construction",
-        "Construction work",
         "Bauarbeiten",
-        "Tunnelbouwwerkzaamheden",
-        "Tunnelling works",
+        "Travaux de construction",
+        "Bouwwerkzaamheden",
+        "Construction work",
+        "Tunnelbauarbeiten",
         "Percement de tunnels",
-        "Tunnelbauarbeiten"
+        "Tunnelbouwwerkzaamheden",
+        "Tunnelling works"
       ],
       "firstSeenAt": "2026-10-28T11:26:54.012Z"
     },
@@ -2999,7 +2911,7 @@
       "publicationReferenceNumbersBDA": [
         "TVL/2026/2029/OOP/VAS_pub01"
       ],
-      "retrievedAt": "2026-12-18T11:29:23.016Z",
+      "retrievedAt": "2026-12-19T10:54:20.684Z",
       "retrievalMethod": "BOSA e-Procurement Search API",
       "noticeUrl": "https://www.publicprocurement.be/publication-workspaces/69f71857-5d9d-4ab0-a429-b465ac6cf59c/general",
       "documentsUrl": "https://www.publicprocurement.be/publication-workspaces/69f71857-5d9d-4ab0-a429-b465ac6cf59c/documents",
@@ -3043,10 +2955,10 @@
         "Ondersteuning in valorisatie van 2 sites (Commanderie in Sint-Pieters-Voeren en Kasteeldomein Vilain XIIII in Leut)",
         "VisitFlanders",
         "71000000",
-        "Architectural, construction, engineering and inspection services",
-        "Dienstleistungen von Architektur-, Konstruktions- und Ingenieurbüros und Prüfstellen",
         "Services d'architecture, services de construction, services d'ingénierie et services d'inspection",
-        "Dienstverlening op het gebied van architectuur, bouwkunde, civiele techniek en inspectie"
+        "Architectural, construction, engineering and inspection services",
+        "Dienstverlening op het gebied van architectuur, bouwkunde, civiele techniek en inspectie",
+        "Dienstleistungen von Architektur-, Konstruktions- und Ingenieurbüros und Prüfstellen"
       ],
       "firstSeenAt": "2026-11-11T12:50:23.684Z"
     },
@@ -3063,7 +2975,7 @@
       "publicationReferenceNumbersBDA": [
         "PPP04D-4096/6463/ID4096_001"
       ],
-      "retrievedAt": "2026-12-18T11:29:23.016Z",
+      "retrievedAt": "2026-12-19T10:54:20.684Z",
       "retrievalMethod": "BOSA e-Procurement Search API",
       "noticeUrl": "https://www.publicprocurement.be/publication-workspaces/b1109e85-f1b0-4f8e-92ce-bb8bfceb427a/general",
       "documentsUrl": "https://www.publicprocurement.be/publication-workspaces/b1109e85-f1b0-4f8e-92ce-bb8bfceb427a/documents",
@@ -3107,10 +3019,10 @@
         "Trajectbegeleiding opmaak en begeleiding PPS procedure herontwikkeling Site Ganshof",
         "Bilzen",
         "85312300",
+        "Guidance and counselling services",
         "Services d'orientation et de conseil professionnel",
-        "Orientierungs- und Beratungsdienste",
         "Diensten voor begeleiding en adviesverlening",
-        "Guidance and counselling services"
+        "Orientierungs- und Beratungsdienste"
       ],
       "firstSeenAt": "2026-12-02T00:02:51.186Z"
     },
@@ -3126,7 +3038,7 @@
       "publicationReferenceNumbersBDA": [
         "PPP0ZJ-194/6281/2026/194_001"
       ],
-      "retrievedAt": "2026-12-18T11:29:23.016Z",
+      "retrievedAt": "2026-12-19T10:54:20.684Z",
       "retrievalMethod": "BOSA e-Procurement Search API",
       "noticeUrl": "https://www.publicprocurement.be/publication-workspaces/3c72585a-fa1e-486b-af1c-5c69bcb4b32b/general",
       "documentsUrl": "https://www.publicprocurement.be/publication-workspaces/3c72585a-fa1e-486b-af1c-5c69bcb4b32b/documents",
@@ -3148,10 +3060,10 @@
       "procedure": "Procedure negociee",
       "cpv": [
         "45214100",
-        "45210000",
         "45000000",
         "45400000",
-        "45215221"
+        "45215221",
+        "45210000"
       ],
       "contractNatures": [
         "WORKS"
@@ -3175,30 +3087,30 @@
         "Design & Build Moerbeke Kinderdagverblijf fase 1 en Design fase 2",
         "i-mens",
         "45214100",
-        "45210000",
         "45000000",
         "45400000",
         "45215221",
-        "Bauarbeiten für Kindergärten",
+        "45210000",
         "Kleuterschoolgebouwen",
-        "Travaux de construction de jardins d'enfants",
         "Construction work for kindergarten buildings",
-        "Travaux de construction de bâtiments",
-        "Bauleistungen im Hochbau",
+        "Bauarbeiten für Kindergärten",
+        "Travaux de construction de jardins d'enfants",
+        "Bauarbeiten",
+        "Travaux de construction",
+        "Bouwwerkzaamheden",
+        "Construction work",
+        "Afwerking van gebouwen",
+        "Baufertigstellung",
+        "Building completion work",
+        "Travaux de parachèvement de bâtiment",
+        "Daycare centre construction work",
+        "Travaux de construction de foyers de jour",
+        "Bau von Tagesstätten",
+        "Bouwen van dagopvangcentrum",
         "Bouwen van gebouwen",
         "Building construction work",
-        "Bouwwerkzaamheden",
-        "Travaux de construction",
-        "Construction work",
-        "Bauarbeiten",
-        "Baufertigstellung",
-        "Travaux de parachèvement de bâtiment",
-        "Building completion work",
-        "Afwerking van gebouwen",
-        "Daycare centre construction work",
-        "Bouwen van dagopvangcentrum",
-        "Bau von Tagesstätten",
-        "Travaux de construction de foyers de jour"
+        "Travaux de construction de bâtiments",
+        "Bauleistungen im Hochbau"
       ],
       "firstSeenAt": "2026-12-05T14:33:39.432Z"
     },
@@ -3215,7 +3127,7 @@
       "publicationReferenceNumbersBDA": [
         "RWT-2026/107_pub01"
       ],
-      "retrievedAt": "2026-12-18T11:29:23.016Z",
+      "retrievedAt": "2026-12-19T10:54:20.684Z",
       "retrievalMethod": "BOSA e-Procurement Search API",
       "noticeUrl": "https://www.publicprocurement.be/publication-workspaces/dda1737e-2917-4bcf-ac2e-cc01393e6edd/general",
       "documentsUrl": "https://www.publicprocurement.be/publication-workspaces/dda1737e-2917-4bcf-ac2e-cc01393e6edd/documents",
@@ -3260,84 +3172,12 @@
         "Conception et réalisation de travaux de rénovation énergétique concernant l'école communale de Lommersweiler de la Commune de Saint-Vith",
         "BEFIN",
         "45000000",
-        "Bouwwerkzaamheden",
+        "Bauarbeiten",
         "Travaux de construction",
-        "Construction work",
-        "Bauarbeiten"
+        "Bouwwerkzaamheden",
+        "Construction work"
       ],
       "firstSeenAt": "2026-11-07T11:49:35.266Z"
-    },
-    {
-      "id": "BOSA-ba01ff41-f99d-4327-af79-1c6b695b81d9",
-      "realNotice": true,
-      "sourceId": "bosa",
-      "noticeId": "440aaa93-dadf-4b5d-8558-dbef3f036573",
-      "noticeIds": [
-        "440aaa93-dadf-4b5d-8558-dbef3f036573",
-        "de506afd-5086-43a3-b54b-3f67af505f00"
-      ],
-      "publicationWorkspaceId": "ba01ff41-f99d-4327-af79-1c6b695b81d9",
-      "publicationReferenceNumbersBDA": [
-        "SMO-2026-DK_pub01"
-      ],
-      "retrievedAt": "2026-12-18T11:29:23.016Z",
-      "retrievalMethod": "BOSA e-Procurement Search API",
-      "noticeUrl": "https://www.publicprocurement.be/publication-workspaces/ba01ff41-f99d-4327-af79-1c6b695b81d9/general",
-      "documentsUrl": "https://www.publicprocurement.be/publication-workspaces/ba01ff41-f99d-4327-af79-1c6b695b81d9/documents",
-      "authenticatedUrl": "https://www.publicprocurement.be/supplier/enterprises/0/tendering-workspaces/publication-workspace-detail/ba01ff41-f99d-4327-af79-1c6b695b81d9",
-      "authenticationMode": "BOSA supplier portal login",
-      "language": "NL",
-      "title": "Design & Build Duinkerkestraat",
-      "buyer": "De Lovie vzw",
-      "buyerGroupId": "culture",
-      "region": "Flandre",
-      "serviceType": "PPP / Developpement",
-      "relevance": {
-        "version": "2026-10-20.1",
-        "category": "design-build",
-        "decision": "include",
-        "reason": "explicit-design-and-build"
-      },
-      "requiresRelevanceReview": false,
-      "procedure": "Procedure negociee",
-      "cpv": [
-        "45000000",
-        "71200000"
-      ],
-      "contractNatures": [
-        "SERVICES",
-        "WORKS"
-      ],
-      "worksAmount": null,
-      "feeAmount": null,
-      "publishedAt": "2026-11-30",
-      "deadline": "2026-12-18",
-      "status": "Avis PPP reel",
-      "risk": "Eleve",
-      "matchBase": 88,
-      "summary": "Design & Build Duinkerkestraat Donnees issues de BOSA e-Procurement. Avis integre par la veille PPP/developpement car le CPV principal peut etre travaux, concession ou services generaux. Montants travaux et honoraires non transmis par la recherche publique: a determiner.",
-      "keywords": [
-        "PPP / Developpement",
-        "Flandre",
-        "NL",
-        "BOSA",
-        "e-Procurement",
-        "marches publics",
-        "design build",
-        "Design & Build Duinkerkestraat",
-        "De Lovie vzw",
-        "45000000",
-        "71200000",
-        "Bouwwerkzaamheden",
-        "Travaux de construction",
-        "Construction work",
-        "Bauarbeiten",
-        "Services d'architecture",
-        "Architectural and related services",
-        "Dienstverlening op het gebied van architectuur en dergelijke",
-        "Dienstleistungen von Architekturbüros"
-      ],
-      "firstSeenAt": "2026-11-05T14:49:56.043Z"
     },
     {
       "id": "BOSA-07d68700-5a9d-4a54-a913-45403449df12",
@@ -3351,7 +3191,7 @@
       "publicationReferenceNumbersBDA": [
         "PRLIE1145_pub01"
       ],
-      "retrievedAt": "2026-12-18T11:29:23.016Z",
+      "retrievedAt": "2026-12-19T10:54:20.684Z",
       "retrievalMethod": "BOSA e-Procurement Search API",
       "noticeUrl": "https://www.publicprocurement.be/publication-workspaces/07d68700-5a9d-4a54-a913-45403449df12/general",
       "documentsUrl": "https://www.publicprocurement.be/publication-workspaces/07d68700-5a9d-4a54-a913-45403449df12/documents",
@@ -3397,10 +3237,10 @@
         "AANSTELLEN ONTWERPER - RESTAURATIE PASTORIJWONING KARTUIZERSTRAAT  LIERDE",
         "SOLVA",
         "71000000",
-        "Architectural, construction, engineering and inspection services",
-        "Dienstleistungen von Architektur-, Konstruktions- und Ingenieurbüros und Prüfstellen",
         "Services d'architecture, services de construction, services d'ingénierie et services d'inspection",
-        "Dienstverlening op het gebied van architectuur, bouwkunde, civiele techniek en inspectie"
+        "Architectural, construction, engineering and inspection services",
+        "Dienstverlening op het gebied van architectuur, bouwkunde, civiele techniek en inspectie",
+        "Dienstleistungen von Architektur-, Konstruktions- und Ingenieurbüros und Prüfstellen"
       ],
       "firstSeenAt": "2026-11-27T15:22:38.250Z"
     },
@@ -3416,7 +3256,7 @@
       "publicationReferenceNumbersBDA": [
         "2026/2-concession_pub01"
       ],
-      "retrievedAt": "2026-12-18T11:29:23.016Z",
+      "retrievedAt": "2026-12-19T10:54:20.684Z",
       "retrievalMethod": "BOSA e-Procurement Search API",
       "noticeUrl": "https://www.publicprocurement.be/publication-workspaces/599d45b0-f8da-4b4a-8cfa-a7e84e9c4dd4/general",
       "documentsUrl": "https://www.publicprocurement.be/publication-workspaces/599d45b0-f8da-4b4a-8cfa-a7e84e9c4dd4/documents",
@@ -3460,10 +3300,10 @@
         "Concession de travaux - Construction et exploitation d’un bassin de natation intégré à un centre pluridisciplinaire de services de santé",
         "Léglise",
         "45000000",
-        "Bouwwerkzaamheden",
+        "Bauarbeiten",
         "Travaux de construction",
-        "Construction work",
-        "Bauarbeiten"
+        "Bouwwerkzaamheden",
+        "Construction work"
       ],
       "firstSeenAt": "2026-11-27T15:22:38.250Z"
     },
@@ -3479,7 +3319,7 @@
       "publicationReferenceNumbersBDA": [
         "2026/17490_pub01"
       ],
-      "retrievedAt": "2026-12-18T11:29:23.016Z",
+      "retrievedAt": "2026-12-19T10:54:20.684Z",
       "retrievalMethod": "BOSA e-Procurement Search API",
       "noticeUrl": "https://www.publicprocurement.be/publication-workspaces/00daaf1a-590d-4da8-b56c-db7bf381545a/general",
       "documentsUrl": "https://www.publicprocurement.be/publication-workspaces/00daaf1a-590d-4da8-b56c-db7bf381545a/documents",
@@ -3523,10 +3363,10 @@
         "PPS 'Freethiel Beveren'",
         "Gemeente Beveren-Kruibeke-Zwijndrecht",
         "45000000",
-        "Bouwwerkzaamheden",
+        "Bauarbeiten",
         "Travaux de construction",
-        "Construction work",
-        "Bauarbeiten"
+        "Bouwwerkzaamheden",
+        "Construction work"
       ],
       "firstSeenAt": "2026-11-30T17:11:37.940Z"
     },
@@ -3542,7 +3382,7 @@
       "publicationReferenceNumbersBDA": [
         "PPP0BI-5191/6397/FOREST_RQ_CQD2C_MP_T_2026_01_001"
       ],
-      "retrievedAt": "2026-12-18T11:29:23.016Z",
+      "retrievedAt": "2026-12-19T10:54:20.684Z",
       "retrievalMethod": "BOSA e-Procurement Search API",
       "noticeUrl": "https://www.publicprocurement.be/publication-workspaces/405a6f63-a377-438c-95c9-77f722ae1f71/general",
       "documentsUrl": "https://www.publicprocurement.be/publication-workspaces/405a6f63-a377-438c-95c9-77f722ae1f71/documents",
@@ -3564,8 +3404,8 @@
       "procedure": "Procedure negociee",
       "cpv": [
         "45000000",
-        "45112723",
-        "45233120"
+        "45233120",
+        "45112723"
       ],
       "contractNatures": [
         "WORKS"
@@ -3590,20 +3430,20 @@
         "Squarebeek : Conception et réalisation (Design & Build) du réaménagement des espaces publics de la Nouvelle Cité",
         "Forest",
         "45000000",
-        "45112723",
         "45233120",
-        "Bouwwerkzaamheden",
-        "Travaux de construction",
-        "Construction work",
+        "45112723",
         "Bauarbeiten",
-        "Landschappelijk ontwerp voor speelterreinen",
-        "Landscaping work for playgrounds",
-        "Travaux d'aménagement paysager de terrains de jeux",
-        "Landschaftsgärtnerische Bauleistungen für Spielplätze",
-        "Travaux de construction de routes",
-        "Wegenbouwwerken",
+        "Travaux de construction",
+        "Bouwwerkzaamheden",
+        "Construction work",
         "Road construction works",
-        "Straßenbauarbeiten"
+        "Straßenbauarbeiten",
+        "Wegenbouwwerken",
+        "Travaux de construction de routes",
+        "Landscaping work for playgrounds",
+        "Landschaftsgärtnerische Bauleistungen für Spielplätze",
+        "Travaux d'aménagement paysager de terrains de jeux",
+        "Landschappelijk ontwerp voor speelterreinen"
       ],
       "firstSeenAt": "2026-11-25T15:50:43.551Z"
     },
@@ -3619,7 +3459,7 @@
       "publicationReferenceNumbersBDA": [
         "S-266-26-000_pub01"
       ],
-      "retrievedAt": "2026-12-18T11:29:23.016Z",
+      "retrievedAt": "2026-12-19T10:54:20.684Z",
       "retrievalMethod": "BOSA e-Procurement Search API",
       "noticeUrl": "https://www.publicprocurement.be/publication-workspaces/56217e7d-49b1-4ab3-b4d5-cb9b0b8acd7d/general",
       "documentsUrl": "https://www.publicprocurement.be/publication-workspaces/56217e7d-49b1-4ab3-b4d5-cb9b0b8acd7d/documents",
@@ -3664,10 +3504,10 @@
         "Opdracht voor het aanstellen van een partner voor het ontwerp en de bouw van een nieuw zwembad voor gemeente Kuurne en de stad Harelbeke, gelegen te Nieuwenhuyse, Kuurne",
         "Farys",
         "45000000",
-        "Bouwwerkzaamheden",
+        "Bauarbeiten",
         "Travaux de construction",
-        "Construction work",
-        "Bauarbeiten"
+        "Bouwwerkzaamheden",
+        "Construction work"
       ],
       "firstSeenAt": "2026-11-27T15:22:38.250Z"
     },
@@ -3683,7 +3523,7 @@
       "publicationReferenceNumbersBDA": [
         "Procare vzw 2026/1 CAS_pub01"
       ],
-      "retrievedAt": "2026-12-18T11:29:23.016Z",
+      "retrievedAt": "2026-12-19T10:54:20.684Z",
       "retrievalMethod": "BOSA e-Procurement Search API",
       "noticeUrl": "https://www.publicprocurement.be/publication-workspaces/6715cdd0-2e9e-4a89-a218-bef8ec7664db/general",
       "documentsUrl": "https://www.publicprocurement.be/publication-workspaces/6715cdd0-2e9e-4a89-a218-bef8ec7664db/documents",
@@ -3730,14 +3570,14 @@
         "Procare",
         "45200000",
         "45223800",
+        "Travaux de construction complète ou partielle et travaux de génie civil",
         "Komplett- oder Teilbauleistungen im Hochbau sowie Tiefbauarbeiten",
         "Volledige of gedeeltelijke bouw- en civieltechnische werkzaamheden",
         "Works for complete or part construction and civil engineering work",
-        "Travaux de construction complète ou partielle et travaux de génie civil",
         "Assemblage et montage de structures préfabriquées",
+        "Monteren en bouwen van prefabconstructies",
         "Assembly and erection of prefabricated structures",
-        "Montage und Errichtung von Fertigkonstruktionen",
-        "Monteren en bouwen van prefabconstructies"
+        "Montage und Errichtung von Fertigkonstruktionen"
       ],
       "firstSeenAt": "2026-11-25T15:50:43.551Z"
     },
@@ -3753,7 +3593,7 @@
       "publicationReferenceNumbersBDA": [
         "PPP0B5-2675/6223/2026/558_001"
       ],
-      "retrievedAt": "2026-12-18T11:29:23.016Z",
+      "retrievedAt": "2026-12-19T10:54:20.684Z",
       "retrievalMethod": "BOSA e-Procurement Search API",
       "noticeUrl": "https://www.publicprocurement.be/publication-workspaces/9f172162-f0e7-43f2-969b-9e853803cd56/general",
       "documentsUrl": "https://www.publicprocurement.be/publication-workspaces/9f172162-f0e7-43f2-969b-9e853803cd56/documents",
@@ -3798,10 +3638,10 @@
         "Valorisation du site \"Champ des possibles\" à Hannut et conception, réalisation, financement, commercialisation et gestion d'un projet mixte, en ce compris la vente d'équipements collectifs en état futur d'achèvement à la Ville de Hannut",
         "Hannut",
         "45000000",
-        "Bouwwerkzaamheden",
+        "Bauarbeiten",
         "Travaux de construction",
-        "Construction work",
-        "Bauarbeiten"
+        "Bouwwerkzaamheden",
+        "Construction work"
       ],
       "firstSeenAt": "2026-11-24T16:01:27.605Z"
     },
@@ -3817,7 +3657,7 @@
       "publicationReferenceNumbersBDA": [
         "TRAV2026/12 bis_pub01"
       ],
-      "retrievedAt": "2026-12-18T11:29:23.016Z",
+      "retrievedAt": "2026-12-19T10:54:20.684Z",
       "retrievalMethod": "BOSA e-Procurement Search API",
       "noticeUrl": "https://www.publicprocurement.be/publication-workspaces/43432310-8a61-4a82-ba9a-9028dc62fa11/general",
       "documentsUrl": "https://www.publicprocurement.be/publication-workspaces/43432310-8a61-4a82-ba9a-9028dc62fa11/documents",
@@ -3839,8 +3679,8 @@
       "procedure": "Procedure ouverte",
       "cpv": [
         "45000000",
-        "92000000",
-        "92610000"
+        "92610000",
+        "92000000"
       ],
       "contractNatures": [
         "SERVICES",
@@ -3864,20 +3704,20 @@
         "CONCESSION DE TRAVAUX ET DE SERVICE AYANT POUR OBJET LA CONCEPTION, LA CONSTRUCTION, LE FINANCEMENT, LA MAINTENANCE ET L'EXPLOITATION D'UN COMPLEXE AQUATIQUE",
         "Boussu",
         "45000000",
-        "92000000",
         "92610000",
-        "Bouwwerkzaamheden",
-        "Travaux de construction",
-        "Construction work",
+        "92000000",
         "Bauarbeiten",
-        "Cultuur-, sport- en recreatiediensten",
-        "Services récréatifs, culturels et sportifs",
-        "Dienstleistungen in den Bereichen Erholung, Kultur und Sport",
-        "Recreational, cultural and sporting services",
-        "Betrieb von Sportanlagen",
+        "Travaux de construction",
+        "Bouwwerkzaamheden",
+        "Construction work",
         "Services d'exploitation d'installations sportives",
         "Exploitatie van sportaccommodatie",
-        "Sports facilities operation services"
+        "Sports facilities operation services",
+        "Betrieb von Sportanlagen",
+        "Recreational, cultural and sporting services",
+        "Cultuur-, sport- en recreatiediensten",
+        "Dienstleistungen in den Bereichen Erholung, Kultur und Sport",
+        "Services récréatifs, culturels et sportifs"
       ],
       "firstSeenAt": "2026-11-25T15:50:43.551Z"
     },
@@ -3893,7 +3733,7 @@
       "publicationReferenceNumbersBDA": [
         "20261118_pub01"
       ],
-      "retrievedAt": "2026-12-18T11:29:23.016Z",
+      "retrievedAt": "2026-12-19T10:54:20.684Z",
       "retrievalMethod": "BOSA e-Procurement Search API",
       "noticeUrl": "https://www.publicprocurement.be/publication-workspaces/aba6ff9a-4dbd-4d46-ae6c-72e26d896b95/general",
       "documentsUrl": "https://www.publicprocurement.be/publication-workspaces/aba6ff9a-4dbd-4d46-ae6c-72e26d896b95/documents",
@@ -3948,26 +3788,26 @@
         "45111100",
         "71200000",
         "45223300",
-        "Bouwen van verzorgingstehuis",
         "Travaux de construction de centres de soins",
-        "Bau von Pflegeheimen",
         "Nursing home construction work",
-        "Landscaping work",
-        "Travaux d'aménagement paysager",
+        "Bau von Pflegeheimen",
+        "Bouwen van verzorgingstehuis",
         "Landschaftsgärtnerische Arbeiten",
+        "Travaux d'aménagement paysager",
         "Werkzaamheden voor landschapsarchitectuur",
-        "Travaux de démolition",
-        "Abbrucharbeiten",
+        "Landscaping work",
         "Demolition work",
+        "Abbrucharbeiten",
+        "Travaux de démolition",
         "Sloopwerkzaamheden",
-        "Services d'architecture",
-        "Architectural and related services",
         "Dienstverlening op het gebied van architectuur en dergelijke",
         "Dienstleistungen von Architekturbüros",
-        "Bau von Parkplätzen",
-        "Parking lot construction work",
+        "Architectural and related services",
+        "Services d'architecture",
         "Travaux de construction de parkings",
-        "Bouwen van parkeerplaats"
+        "Bouwen van parkeerplaats",
+        "Bau von Parkplätzen",
+        "Parking lot construction work"
       ],
       "firstSeenAt": "2026-11-20T14:11:34.176Z"
     },
@@ -3983,7 +3823,7 @@
       "publicationReferenceNumbersBDA": [
         "023-2026   PCAN_pub01"
       ],
-      "retrievedAt": "2026-12-18T11:29:23.016Z",
+      "retrievedAt": "2026-12-19T10:54:20.684Z",
       "retrievalMethod": "BOSA e-Procurement Search API",
       "noticeUrl": "https://www.publicprocurement.be/publication-workspaces/590fbee4-c363-472e-b3a6-05c2eceaec10/general",
       "documentsUrl": "https://www.publicprocurement.be/publication-workspaces/590fbee4-c363-472e-b3a6-05c2eceaec10/documents",
@@ -4028,10 +3868,10 @@
         "Création d'un centre d'entreprises n°2 sur le parc d'activités économiques de Galaxia",
         "IDELUX Développement",
         "45210000",
-        "Travaux de construction de bâtiments",
-        "Bauleistungen im Hochbau",
         "Bouwen van gebouwen",
-        "Building construction work"
+        "Building construction work",
+        "Travaux de construction de bâtiments",
+        "Bauleistungen im Hochbau"
       ],
       "firstSeenAt": "2026-11-17T14:42:54.222Z"
     },
@@ -4047,7 +3887,7 @@
       "publicationReferenceNumbersBDA": [
         "BAC/2026/040_pub01"
       ],
-      "retrievedAt": "2026-12-18T11:29:23.016Z",
+      "retrievedAt": "2026-12-19T10:54:20.684Z",
       "retrievalMethod": "BOSA e-Procurement Search API",
       "noticeUrl": "https://www.publicprocurement.be/publication-workspaces/ea0fd73f-7aa4-4b33-968a-6b526474a9f2/general",
       "documentsUrl": "https://www.publicprocurement.be/publication-workspaces/ea0fd73f-7aa4-4b33-968a-6b526474a9f2/documents",
@@ -4094,14 +3934,14 @@
         "Brussels Airport Company nv",
         "45343230",
         "45235100",
-        "Installation von Sprinkleranlagen",
         "Sprinkler systems installation work",
         "Travaux d'installation de systèmes de pulvérisation d'eau",
         "Installeren van sprinklersystemen",
-        "Bouwwerkzaamheden voor luchthavens",
-        "Construction work for airports",
+        "Installation von Sprinkleranlagen",
         "Travaux de construction d'aéroports",
-        "Bauarbeiten für Flughäfen"
+        "Bauarbeiten für Flughäfen",
+        "Construction work for airports",
+        "Bouwwerkzaamheden voor luchthavens"
       ],
       "firstSeenAt": "2026-11-18T14:21:29.206Z"
     },
@@ -4117,13 +3957,13 @@
       "publicationReferenceNumbersBDA": [
         "TO/INV/VIE/1/U1 – DWV-TLP.VIE-PPS-01_pub01"
       ],
-      "retrievedAt": "2026-12-18T11:29:23.016Z",
+      "retrievedAt": "2026-12-19T10:54:20.684Z",
       "retrievalMethod": "BOSA e-Procurement Search API",
       "noticeUrl": "https://www.publicprocurement.be/publication-workspaces/8930acb1-7583-4f4f-b42b-85c37008a09f/general",
       "documentsUrl": "https://www.publicprocurement.be/publication-workspaces/8930acb1-7583-4f4f-b42b-85c37008a09f/documents",
       "authenticatedUrl": "https://www.publicprocurement.be/supplier/enterprises/0/tendering-workspaces/publication-workspace-detail/8930acb1-7583-4f4f-b42b-85c37008a09f",
       "authenticationMode": "BOSA supplier portal login",
-      "language": "NL/EN/FR",
+      "language": "EN/NL/FR",
       "title": "Le Marché DBFM relatif à la rénovation intégrale du tunnel des Quatre Bras (Vierarmentunnel)",
       "buyer": "De Werkvennootschap NV van publiek recht",
       "buyerGroupId": "regions-provinces",
@@ -4155,7 +3995,7 @@
       "keywords": [
         "PPP / Developpement",
         "Flandre",
-        "NL/EN/FR",
+        "EN/NL/FR",
         "BOSA",
         "e-Procurement",
         "marches publics",
@@ -4164,14 +4004,14 @@
         "De Werkvennootschap NV van publiek recht",
         "45000000",
         "45200000",
-        "Bouwwerkzaamheden",
-        "Travaux de construction",
-        "Construction work",
         "Bauarbeiten",
+        "Travaux de construction",
+        "Bouwwerkzaamheden",
+        "Construction work",
+        "Travaux de construction complète ou partielle et travaux de génie civil",
         "Komplett- oder Teilbauleistungen im Hochbau sowie Tiefbauarbeiten",
         "Volledige of gedeeltelijke bouw- en civieltechnische werkzaamheden",
-        "Works for complete or part construction and civil engineering work",
-        "Travaux de construction complète ou partielle et travaux de génie civil"
+        "Works for complete or part construction and civil engineering work"
       ],
       "firstSeenAt": "2026-11-17T14:42:54.222Z"
     },
@@ -4188,7 +4028,7 @@
       "publicationReferenceNumbersBDA": [
         "PPP0UX-545/6097/AB-510_001"
       ],
-      "retrievedAt": "2026-12-18T11:29:23.016Z",
+      "retrievedAt": "2026-12-19T10:54:20.684Z",
       "retrievalMethod": "BOSA e-Procurement Search API",
       "noticeUrl": "https://www.publicprocurement.be/publication-workspaces/3052e87a-0728-4cd9-89af-aa2553d3927c/general",
       "documentsUrl": "https://www.publicprocurement.be/publication-workspaces/3052e87a-0728-4cd9-89af-aa2553d3927c/documents",
@@ -4233,10 +4073,10 @@
         "DBFMO – Piscine Site Abattoir",
         "Société d'aménagement urbain, société anonyme de droit public",
         "45212212",
-        "Construction work for swimming pool",
         "Travaux de construction de piscines",
-        "Bauarbeiten für Schwimmbäder",
-        "Bouwwerkzaamheden voor zwembad"
+        "Bouwwerkzaamheden voor zwembad",
+        "Construction work for swimming pool",
+        "Bauarbeiten für Schwimmbäder"
       ],
       "firstSeenAt": "2026-10-21T10:21:29.368Z"
     },
@@ -4252,7 +4092,7 @@
       "publicationReferenceNumbersBDA": [
         "430104 Andenne PPP_pub01"
       ],
-      "retrievedAt": "2026-12-18T11:29:23.016Z",
+      "retrievedAt": "2026-12-19T10:54:20.684Z",
       "retrievalMethod": "BOSA e-Procurement Search API",
       "noticeUrl": "https://www.publicprocurement.be/publication-workspaces/9f5d3fb7-ca3b-43c8-8e13-b4c67332efca/general",
       "documentsUrl": "https://www.publicprocurement.be/publication-workspaces/9f5d3fb7-ca3b-43c8-8e13-b4c67332efca/documents",
@@ -4299,14 +4139,14 @@
         "Société Wallonne du Logement",
         "45000000",
         "70000000",
-        "Bouwwerkzaamheden",
-        "Travaux de construction",
-        "Construction work",
         "Bauarbeiten",
+        "Travaux de construction",
+        "Bouwwerkzaamheden",
+        "Construction work",
+        "Immobiliendienste",
         "Makelaarsdiensten",
-        "Services immobiliers",
         "Real estate services",
-        "Immobiliendienste"
+        "Services immobiliers"
       ],
       "firstSeenAt": "2026-10-30T11:28:42.924Z"
     },
@@ -4322,7 +4162,7 @@
       "publicationReferenceNumbersBDA": [
         "2025/28_pub01"
       ],
-      "retrievedAt": "2026-12-18T11:29:23.016Z",
+      "retrievedAt": "2026-12-19T10:54:20.684Z",
       "retrievalMethod": "BOSA e-Procurement Search API",
       "noticeUrl": "https://www.publicprocurement.be/publication-workspaces/ab3f9631-29ca-4dbb-b65f-235c0c4fea96/general",
       "documentsUrl": "https://www.publicprocurement.be/publication-workspaces/ab3f9631-29ca-4dbb-b65f-235c0c4fea96/documents",
@@ -4366,9 +4206,9 @@
         "Concession de travaux : Construction, gestion et exploitation de 4 terrains de padel et/ou pickeball intérieurs",
         "Chastre",
         "45212221",
-        "Bouwwerkzaamheden voor installaties voor sportterrein",
-        "Construction work in connection with structures for sports ground",
         "Bauarbeiten für Sportplätze",
+        "Construction work in connection with structures for sports ground",
+        "Bouwwerkzaamheden voor installaties voor sportterrein",
         "Travaux de construction d'ouvrages pour terrain de sports"
       ],
       "firstSeenAt": "2026-10-28T11:26:54.012Z"
@@ -4385,7 +4225,7 @@
       "publicationReferenceNumbersBDA": [
         "MV-ZWALUWNEST-2026._pub01"
       ],
-      "retrievedAt": "2026-12-18T11:29:23.016Z",
+      "retrievedAt": "2026-12-19T10:54:20.684Z",
       "retrievalMethod": "BOSA e-Procurement Search API",
       "noticeUrl": "https://www.publicprocurement.be/publication-workspaces/9a39b182-161c-4bba-8fd6-d41d5f0962b0/general",
       "documentsUrl": "https://www.publicprocurement.be/publication-workspaces/9a39b182-161c-4bba-8fd6-d41d5f0962b0/documents",
@@ -4429,83 +4269,85 @@
         "Informatieve marktverkenning voor de toekomstige invulling van site Zwaluwnest te Edegem",
         "Edegem",
         "70123200",
-        "Sale of non-residential estate",
-        "Vente de biens immobiliers à usage non résidentiel",
         "Verkauf von Nichtwohnimmobilien",
-        "Verkopen van niet voor bewoning bestemd onroerend goed"
+        "Verkopen van niet voor bewoning bestemd onroerend goed",
+        "Sale of non-residential estate",
+        "Vente de biens immobiliers à usage non résidentiel"
       ],
       "firstSeenAt": "2026-10-20T10:12:26.291Z"
     },
     {
-      "id": "BOSA-d06d858b-2103-46d1-9233-56b5dffc9440",
+      "id": "BOSA-5f025967-27e2-4c08-bb5b-775b8fe5da73",
       "realNotice": true,
       "sourceId": "bosa",
-      "noticeId": "2e6b8732-b1a8-4e66-8e32-2839bc7d5d9a",
+      "noticeId": "8745a8e8-7871-4768-a1a6-ce21a9cec1da",
       "noticeIds": [
-        "2e6b8732-b1a8-4e66-8e32-2839bc7d5d9a"
+        "8745a8e8-7871-4768-a1a6-ce21a9cec1da"
       ],
-      "publicationWorkspaceId": "d06d858b-2103-46d1-9233-56b5dffc9440",
+      "publicationWorkspaceId": "5f025967-27e2-4c08-bb5b-775b8fe5da73",
       "publicationReferenceNumbersBDA": [
-        "CHULG/26.082_pub01"
+        "CPAS2026-11_pub01"
       ],
-      "retrievedAt": "2026-12-18T11:29:23.016Z",
+      "retrievedAt": "2026-12-19T10:54:20.684Z",
       "retrievalMethod": "BOSA e-Procurement Search API",
-      "noticeUrl": "https://www.publicprocurement.be/publication-workspaces/d06d858b-2103-46d1-9233-56b5dffc9440/general",
-      "documentsUrl": "https://www.publicprocurement.be/publication-workspaces/d06d858b-2103-46d1-9233-56b5dffc9440/documents",
-      "authenticatedUrl": "https://www.publicprocurement.be/supplier/enterprises/0/tendering-workspaces/publication-workspace-detail/d06d858b-2103-46d1-9233-56b5dffc9440",
+      "noticeUrl": "https://www.publicprocurement.be/publication-workspaces/5f025967-27e2-4c08-bb5b-775b8fe5da73/general",
+      "documentsUrl": "https://www.publicprocurement.be/publication-workspaces/5f025967-27e2-4c08-bb5b-775b8fe5da73/documents",
+      "authenticatedUrl": "https://www.publicprocurement.be/supplier/enterprises/0/tendering-workspaces/publication-workspace-detail/5f025967-27e2-4c08-bb5b-775b8fe5da73",
       "authenticationMode": "BOSA supplier portal login",
-      "language": "FR",
-      "title": "LA TRANSFORMATION, L’EXTENSION ET LA MODERNISATION DES SERVICES D’IMAGERIE MÉDICALE ET DES URGENCES DU CHU DE LIÈGE – SITE DU SART TILMAN : MARCHÉ DE TRAVAUX COMPRENANT LA CONCEPTION ET LA RÉALISATION DE L’OUVRAGE (DESIGN & BUILD)",
-      "buyer": "Centre Hospitalier Universitaire de Liège",
-      "buyerGroupId": "regions-provinces",
-      "region": "Wallonie",
-      "serviceType": "PPP / Developpement",
+      "language": "NL/FR",
+      "title": "LE REMPLACEMENT, LA CRÉATION, L’INSTALLATION ET L’ENTRETIEN D'ASCENSEURS SUR LE SITE CHARRETTE 27",
+      "buyer": "CPAS Woluwé-Saint-Lambert",
+      "buyerGroupId": "brussels-local-authorities",
+      "region": "Bruxelles",
+      "serviceType": "Prescripteur public",
       "relevance": {
         "version": "2026-10-20.1",
-        "category": "design-build",
-        "decision": "include",
-        "reason": "explicit-design-and-build"
+        "category": "review",
+        "decision": "review",
+        "reason": "works-with-possible-design-lot"
       },
-      "requiresRelevanceReview": false,
-      "procedure": "Procedure negociee",
+      "requiresRelevanceReview": true,
+      "procedure": "Procedure ouverte",
       "cpv": [
-        "45000000"
+        "45313100"
       ],
       "contractNatures": [
+        "SERVICES",
+        "SUPPLIES",
         "WORKS"
       ],
       "worksAmount": null,
       "feeAmount": null,
-      "publishedAt": "2026-09-29",
-      "deadline": "2026-12-18",
-      "status": "Avis PPP reel",
-      "risk": "Eleve",
-      "matchBase": 88,
-      "summary": "LA TRANSFORMATION, L’EXTENSION ET LA MODERNISATION DES SERVICES D’IMAGERIE MÉDICALE ET DES URGENCES DU CHU DE LIÈGE – SITE DU SART TILMAN : MARCHÉ DE TRAVAUX COMPRENANT LA CONCEPTION ET LA RÉALISATION DE L’OUVRAGE (DESIGN & BUILD) DOSSIER DE CANDIDATURE Donnees issues de BOSA e-Procurement. Avis integre par la veille PPP/developpement car le CPV principal peut etre travaux, concession ou services generaux. Montants travaux et honoraires non transmis par la recherche publique: a determiner.",
+      "publishedAt": "2026-12-18",
+      "deadline": "2027-02-02",
+      "status": "Avis prescripteur prioritaire reel",
+      "risk": "Faible",
+      "matchBase": 82,
+      "summary": "Le présent marché porte sur le renouvellement progressif du parc d’ascenseurs du site Charrette 27. Le marché est conçu comme un marché global confié à un seul titulaire, avec exécution en phases successives, selon les besoins opérationnels du maître d’ouvrage et l’avancement du dossier. Le périmètre global comprend : • - le remplacement de l’ascenseur 48201 – simplex ; • - le remplacement de l’ascenseur 48199 – duplex gauche ; • - le remplacement de l’ascenseur 48200 – duplex droit ; • - la création d’un nouvel ascenseur extérieur en pylône ; • - l’entretien de l’ensemble du parc concerné. • Le présent marché constitue donc à la fois un marché de fournitures, de travaux et de services. Pertinence a verifier: la mission de conception ou le role accessible a une agence reste a confirmer. Donnees issues de BOSA e-Procurement. Avis integre par la veille prescripteurs bruxellois prioritaires. Montants travaux et honoraires non transmis par la recherche publique: a determiner.",
       "keywords": [
-        "PPP / Developpement",
-        "Wallonie",
-        "FR",
+        "Prescripteur public",
+        "Bruxelles",
+        "NL/FR",
         "BOSA",
         "e-Procurement",
         "marches publics",
-        "design build",
-        "LA TRANSFORMATION, L’EXTENSION ET LA MODERNISATION DES SERVICES D’IMAGERIE MÉDICALE ET DES URGENCES DU CHU DE LIÈGE – SITE DU SART TILMAN : MARCHÉ DE TRAVAUX COMPRENANT LA CONCEPTION ET LA RÉALISATION DE L’OUVRAGE (DESIGN & BUILD)",
-        "Centre Hospitalier Universitaire de Liège",
-        "45000000",
-        "Bouwwerkzaamheden",
-        "Travaux de construction",
-        "Construction work",
-        "Bauarbeiten"
+        "prescripteur bruxellois",
+        "LE REMPLACEMENT, LA CRÉATION, L’INSTALLATION ET L’ENTRETIEN D'ASCENSEURS SUR LE SITE CHARRETTE 27",
+        "CPAS Woluwé-Saint-Lambert",
+        "45313100",
+        "Lift installation work",
+        "Installation von Aufzügen",
+        "Installeren van liften",
+        "Travaux d'installation d'ascenseurs"
       ],
-      "firstSeenAt": "2026-10-20T10:12:26.291Z"
+      "firstSeenAt": "2026-12-19T10:54:20.684Z"
     },
     {
       "id": "BMA-reamenager-les-annexes-des-halles-de-schaerbeek",
       "realNotice": true,
       "sourceId": "bma",
       "noticeId": "reamenager-les-annexes-des-halles-de-schaerbeek",
-      "retrievedAt": "2026-12-18T11:29:31.143Z",
+      "retrievedAt": "2026-12-19T10:54:28.979Z",
       "retrievalMethod": "BMA Appels HTML detail page",
       "noticeUrl": "https://bma.brussels/reamenager-les-annexes-des-halles-de-schaerbeek/",
       "documentsUrl": "https://eur03.safelinks.protection.outlook.com/?url=https%3A%2F%2Fus.list-manage.com%2FlODMpRLViAz%3Fe%3D8beaee1b4a%26c2id%3D4d13f9d4a5a47461e283c4d6526f1805&amp;data=05%7C02%7Cbdemeester%40perspective.brussels%7C1603f78069f540ed769b08df49ffb522%7C63fd5aafd8f74f96a0377761ecee2e12%7C0%7C0%7C639311034763097379%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&amp;sdata=6nAb65t%2FirLKX1HYkjfozmXqpCc%2FRjrhMs5p14YClaI%3D&amp;reserved=0",
