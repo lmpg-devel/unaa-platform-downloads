@@ -1,23 +1,23 @@
 {
   "schemaVersion": "market-opportunity.v1",
   "moduleId": "veille-archi-marches",
-  "generatedAt": "2026-12-22T12:53:26.672Z",
-  "exportedAt": "2026-12-22T12:53:27.611Z",
+  "generatedAt": "2026-12-23T12:31:14.259Z",
+  "exportedAt": "2026-12-23T12:31:15.747Z",
   "count": 71,
   "changes": {
     "baselineAvailable": true,
     "added": 3,
     "removed": 3,
-    "updated": 9,
+    "updated": 5,
     "addedKeys": [
-      "ted:892134-2026",
-      "bosa:a038a95e-d43b-4838-8570-ffb2a823066a",
-      "bosa:a885724f-1993-47fb-9919-2ed4c299438e"
+      "bosa:c71f63c2-7170-4739-8266-b98c5f22fd09",
+      "bosa:adf97869-d40b-4be4-acce-1e70fafad0d4",
+      "bosa:f76b2525-9f44-4543-af00-7a9017ba9d15"
     ],
     "removedKeys": [
-      "bosa:aa53c260-aac1-43de-925e-34afebbc469f",
-      "bosa:15e13442-d9bd-4ded-8084-9cba7577b4a6",
-      "bma:reamenager-les-annexes-des-halles-de-schaerbeek"
+      "bosa:2e6b8732-b1a8-4e66-8e32-2839bc7d5d9a",
+      "bosa:085f9221-a0f8-477c-b895-5c89c1398619",
+      "bosa:2e656e38-d11d-4b80-a335-9010f206ab85"
     ]
   },
   "sourceCounts": {
@@ -34,7 +34,7 @@
       "noticeId": "796024-2026",
       "noticeIdentifier": "ffaa5647-cb62-4af8-b021-03b9bfaf673f",
       "publicationNumber": "796024-2026",
-      "retrievedAt": "2026-12-22T12:51:30.688Z",
+      "retrievedAt": "2026-12-23T12:30:49.062Z",
       "retrievalMethod": "TED Search API v3",
       "noticeUrl": "https://ted.europa.eu/fr/notice/-/detail/796024-2026",
       "rawHtmlUrl": "https://ted.europa.eu/fr/notice/796024-2026/html",
@@ -76,7 +76,7 @@
       "noticeId": "849788-2026",
       "noticeIdentifier": "a13cbb60-ae49-45f2-9ee4-ada4c5792d7c",
       "publicationNumber": "849788-2026",
-      "retrievedAt": "2026-12-22T12:51:30.688Z",
+      "retrievedAt": "2026-12-23T12:30:49.062Z",
       "retrievalMethod": "TED Search API v3",
       "noticeUrl": "https://ted.europa.eu/fr/notice/-/detail/849788-2026",
       "rawHtmlUrl": "https://ted.europa.eu/fr/notice/849788-2026/html",
@@ -120,7 +120,7 @@
       "noticeId": "849967-2026",
       "noticeIdentifier": "9de0d9a0-c379-49a8-8ecb-afb6ccb18b80",
       "publicationNumber": "849967-2026",
-      "retrievedAt": "2026-12-22T12:51:30.688Z",
+      "retrievedAt": "2026-12-23T12:30:49.062Z",
       "retrievalMethod": "TED Search API v3",
       "noticeUrl": "https://ted.europa.eu/fr/notice/-/detail/849967-2026",
       "rawHtmlUrl": "https://ted.europa.eu/fr/notice/849967-2026/html",
@@ -162,7 +162,7 @@
       "noticeId": "856423-2026",
       "noticeIdentifier": "8d342d89-004f-42f7-a1b8-433fa92cb04b",
       "publicationNumber": "856423-2026",
-      "retrievedAt": "2026-12-22T12:51:30.688Z",
+      "retrievedAt": "2026-12-23T12:30:49.062Z",
       "retrievalMethod": "TED Search API v3",
       "noticeUrl": "https://ted.europa.eu/fr/notice/-/detail/856423-2026",
       "rawHtmlUrl": "https://ted.europa.eu/fr/notice/856423-2026/html",
@@ -204,7 +204,7 @@
       "noticeId": "864870-2026",
       "noticeIdentifier": "0ccec091-c364-454f-b674-85a26e6fde43",
       "publicationNumber": "864870-2026",
-      "retrievedAt": "2026-12-22T12:51:30.688Z",
+      "retrievedAt": "2026-12-23T12:30:49.062Z",
       "retrievalMethod": "TED Search API v3",
       "noticeUrl": "https://ted.europa.eu/fr/notice/-/detail/864870-2026",
       "rawHtmlUrl": "https://ted.europa.eu/fr/notice/864870-2026/html",
@@ -246,7 +246,7 @@
       "noticeId": "876848-2026",
       "noticeIdentifier": "a11d9609-abcd-48d8-9cc9-85813feb2fa2",
       "publicationNumber": "876848-2026",
-      "retrievedAt": "2026-12-22T12:51:30.688Z",
+      "retrievedAt": "2026-12-23T12:30:49.062Z",
       "retrievalMethod": "TED Search API v3",
       "noticeUrl": "https://ted.europa.eu/fr/notice/-/detail/876848-2026",
       "rawHtmlUrl": "https://ted.europa.eu/fr/notice/876848-2026/html",
@@ -288,7 +288,7 @@
       "noticeId": "876974-2026",
       "noticeIdentifier": "fa779af2-6b83-496d-9777-71da1aeaa18a",
       "publicationNumber": "876974-2026",
-      "retrievedAt": "2026-12-22T12:51:30.688Z",
+      "retrievedAt": "2026-12-23T12:30:49.062Z",
       "retrievalMethod": "TED Search API v3",
       "noticeUrl": "https://ted.europa.eu/fr/notice/-/detail/876974-2026",
       "rawHtmlUrl": "https://ted.europa.eu/fr/notice/876974-2026/html",
@@ -332,7 +332,7 @@
       "noticeId": "878564-2026",
       "noticeIdentifier": "44487c23-839d-458c-aeaf-c7dabaa00e97",
       "publicationNumber": "878564-2026",
-      "retrievedAt": "2026-12-22T12:51:30.688Z",
+      "retrievedAt": "2026-12-23T12:30:49.062Z",
       "retrievalMethod": "TED Search API v3",
       "noticeUrl": "https://ted.europa.eu/fr/notice/-/detail/878564-2026",
       "rawHtmlUrl": "https://ted.europa.eu/fr/notice/878564-2026/html",
@@ -374,7 +374,7 @@
       "noticeId": "880647-2026",
       "noticeIdentifier": "69dea1f7-991f-47f5-80c3-caf1559612a8",
       "publicationNumber": "880647-2026",
-      "retrievedAt": "2026-12-22T12:51:30.688Z",
+      "retrievedAt": "2026-12-23T12:30:49.062Z",
       "retrievalMethod": "TED Search API v3",
       "noticeUrl": "https://ted.europa.eu/fr/notice/-/detail/880647-2026",
       "rawHtmlUrl": "https://ted.europa.eu/fr/notice/880647-2026/html",
@@ -418,7 +418,7 @@
       "noticeId": "881248-2026",
       "noticeIdentifier": "11525389-d6e5-4365-a5a7-18e8846a878b",
       "publicationNumber": "881248-2026",
-      "retrievedAt": "2026-12-22T12:51:30.688Z",
+      "retrievedAt": "2026-12-23T12:30:49.062Z",
       "retrievalMethod": "TED Search API v3",
       "noticeUrl": "https://ted.europa.eu/fr/notice/-/detail/881248-2026",
       "rawHtmlUrl": "https://ted.europa.eu/fr/notice/881248-2026/html",
@@ -460,7 +460,7 @@
       "noticeId": "885157-2026",
       "noticeIdentifier": "e304c25e-2c7d-4109-969d-0f8a67b5334d",
       "publicationNumber": "885157-2026",
-      "retrievedAt": "2026-12-22T12:51:30.688Z",
+      "retrievedAt": "2026-12-23T12:30:49.062Z",
       "retrievalMethod": "TED Search API v3",
       "noticeUrl": "https://ted.europa.eu/fr/notice/-/detail/885157-2026",
       "rawHtmlUrl": "https://ted.europa.eu/fr/notice/885157-2026/html",
@@ -502,7 +502,7 @@
       "noticeId": "886841-2026",
       "noticeIdentifier": "38908d74-9426-431a-bba5-fd4a83bb904c",
       "publicationNumber": "886841-2026",
-      "retrievedAt": "2026-12-22T12:51:30.688Z",
+      "retrievedAt": "2026-12-23T12:30:49.062Z",
       "retrievalMethod": "TED Search API v3",
       "noticeUrl": "https://ted.europa.eu/fr/notice/-/detail/886841-2026",
       "rawHtmlUrl": "https://ted.europa.eu/fr/notice/886841-2026/html",
@@ -544,7 +544,7 @@
       "noticeId": "887518-2026",
       "noticeIdentifier": "b1bba5c5-9395-4e2b-b5d6-df8ad44f256b",
       "publicationNumber": "887518-2026",
-      "retrievedAt": "2026-12-22T12:51:30.688Z",
+      "retrievedAt": "2026-12-23T12:30:49.062Z",
       "retrievalMethod": "TED Search API v3",
       "noticeUrl": "https://ted.europa.eu/fr/notice/-/detail/887518-2026",
       "rawHtmlUrl": "https://ted.europa.eu/fr/notice/887518-2026/html",
@@ -588,7 +588,7 @@
       "noticeId": "889694-2026",
       "noticeIdentifier": "c80a408b-ded1-45cf-8733-a916a7abd0d9",
       "publicationNumber": "889694-2026",
-      "retrievedAt": "2026-12-22T12:51:30.688Z",
+      "retrievedAt": "2026-12-23T12:30:49.062Z",
       "retrievalMethod": "TED Search API v3",
       "noticeUrl": "https://ted.europa.eu/fr/notice/-/detail/889694-2026",
       "rawHtmlUrl": "https://ted.europa.eu/fr/notice/889694-2026/html",
@@ -630,7 +630,7 @@
       "noticeId": "892134-2026",
       "noticeIdentifier": "17634c62-04bf-49f7-ba1a-f580fe90f9a0",
       "publicationNumber": "892134-2026",
-      "retrievedAt": "2026-12-22T12:51:30.688Z",
+      "retrievedAt": "2026-12-23T12:30:49.062Z",
       "retrievalMethod": "TED Search API v3",
       "noticeUrl": "https://ted.europa.eu/fr/notice/-/detail/892134-2026",
       "rawHtmlUrl": "https://ted.europa.eu/fr/notice/892134-2026/html",
@@ -670,6 +670,211 @@
       "firstSeenAt": "2026-12-22T12:51:30.688Z"
     },
     {
+      "id": "BOSA-dd360736-1f56-4325-8652-6ff3071e4e05",
+      "realNotice": true,
+      "sourceId": "bosa",
+      "noticeId": "c71f63c2-7170-4739-8266-b98c5f22fd09",
+      "noticeIds": [
+        "c71f63c2-7170-4739-8266-b98c5f22fd09"
+      ],
+      "publicationWorkspaceId": "dd360736-1f56-4325-8652-6ff3071e4e05",
+      "publicationReferenceNumbersBDA": [
+        "2027-PRIJSVRAAG VOOR ONTWERPTEAM : KLEIN RUSLAND FASE 1C +II_pub01"
+      ],
+      "retrievedAt": "2026-12-23T12:30:51.048Z",
+      "retrievalMethod": "BOSA e-Procurement Search API",
+      "noticeUrl": "https://www.publicprocurement.be/publication-workspaces/dd360736-1f56-4325-8652-6ff3071e4e05/general",
+      "documentsUrl": "https://www.publicprocurement.be/publication-workspaces/dd360736-1f56-4325-8652-6ff3071e4e05/documents",
+      "authenticatedUrl": "https://www.publicprocurement.be/supplier/enterprises/0/tendering-workspaces/publication-workspace-detail/dd360736-1f56-4325-8652-6ff3071e4e05",
+      "authenticationMode": "BOSA supplier portal login",
+      "language": "NL",
+      "title": "Ontwerpteam voor het bouwen en slopen van een 100-tal sociale woningen gelegen in de historische wijk \"Klein Rusland\" te 9060 ZELZATE",
+      "buyer": "Meetjeslandse Bouwmaatschappij voor Volkswoningen c.v.b.a.",
+      "buyerGroupId": "social-flanders",
+      "region": "Flandre",
+      "serviceType": "Architecture",
+      "relevance": {
+        "version": "2026-10-20.1",
+        "category": "design",
+        "decision": "include",
+        "reason": "explicit-design-mission"
+      },
+      "requiresRelevanceReview": false,
+      "procedure": "Procedure negociee",
+      "cpv": [
+        "71200000"
+      ],
+      "contractNatures": [
+        "SERVICES"
+      ],
+      "worksAmount": null,
+      "feeAmount": null,
+      "publishedAt": "2026-12-23",
+      "deadline": "2027-02-15",
+      "status": "Avis BOSA reel",
+      "risk": "Faible",
+      "matchBase": 82,
+      "summary": "Ontwerpteam voor het bouwen en slopen van een 100-tal sociale woningen gelegen in de historische wijk \"Klein Rusland\" te 9060 ZELZATE. Donnees issues de BOSA e-Procurement. Montants travaux et honoraires non transmis par la recherche publique: a determiner.",
+      "keywords": [
+        "Architecture",
+        "Flandre",
+        "NL",
+        "BOSA",
+        "e-Procurement",
+        "marches publics",
+        "architecture",
+        "architectuur",
+        "Ontwerpteam voor het bouwen en slopen van een 100-tal sociale woningen gelegen in de historische wijk \"Klein Rusland\" te 9060 ZELZATE",
+        "Meetjeslandse Bouwmaatschappij voor Volkswoningen c.v.b.a.",
+        "71200000",
+        "Dienstverlening op het gebied van architectuur en dergelijke",
+        "Dienstleistungen von Architekturbüros",
+        "Architectural and related services",
+        "Services d'architecture"
+      ],
+      "firstSeenAt": "2026-12-23T12:30:51.048Z"
+    },
+    {
+      "id": "BOSA-3b4eefb2-9b8f-4e57-bde1-bee0049c20f9",
+      "realNotice": true,
+      "sourceId": "bosa",
+      "noticeId": "adf97869-d40b-4be4-acce-1e70fafad0d4",
+      "noticeIds": [
+        "adf97869-d40b-4be4-acce-1e70fafad0d4"
+      ],
+      "publicationWorkspaceId": "3b4eefb2-9b8f-4e57-bde1-bee0049c20f9",
+      "publicationReferenceNumbersBDA": [
+        "0006_A04_001_BB_W01_S01_pub01"
+      ],
+      "retrievedAt": "2026-12-23T12:30:51.048Z",
+      "retrievalMethod": "BOSA e-Procurement Search API",
+      "noticeUrl": "https://www.publicprocurement.be/publication-workspaces/3b4eefb2-9b8f-4e57-bde1-bee0049c20f9/general",
+      "documentsUrl": "https://www.publicprocurement.be/publication-workspaces/3b4eefb2-9b8f-4e57-bde1-bee0049c20f9/documents",
+      "authenticatedUrl": "https://www.publicprocurement.be/supplier/enterprises/0/tendering-workspaces/publication-workspace-detail/3b4eefb2-9b8f-4e57-bde1-bee0049c20f9",
+      "authenticationMode": "BOSA supplier portal login",
+      "language": "NL",
+      "title": "Technisch ontwerp voor waterbeheersingswerken op de Grote Molenbeek aan de Kouterbaan/Maldersesteenweg in Londerzeel",
+      "buyer": "Vlaamse Milieumaatschappij",
+      "buyerGroupId": "transport-ports",
+      "region": "Flandre",
+      "serviceType": "Architecture",
+      "relevance": {
+        "version": "2026-10-20.1",
+        "category": "design",
+        "decision": "include",
+        "reason": "architectural-or-planning-cpv"
+      },
+      "requiresRelevanceReview": false,
+      "procedure": "Procedure ouverte",
+      "cpv": [
+        "71220000",
+        "71242000",
+        "71320000"
+      ],
+      "contractNatures": [
+        "SERVICES"
+      ],
+      "worksAmount": null,
+      "feeAmount": null,
+      "publishedAt": "2026-12-23",
+      "deadline": "2027-01-29",
+      "status": "Avis BOSA reel",
+      "risk": "Faible",
+      "matchBase": 82,
+      "summary": "Het voorwerp van de opdracht betreft de technische uitwerking van infrastructuurwerken aan de Kouterbaan/Maldersesteenweg in Londerzeel in het kader van waterbeheersing van de Grote Molenbeek Donnees issues de BOSA e-Procurement. Montants travaux et honoraires non transmis par la recherche publique: a determiner.",
+      "keywords": [
+        "Architecture",
+        "Flandre",
+        "NL",
+        "BOSA",
+        "e-Procurement",
+        "marches publics",
+        "architecture",
+        "architectuur",
+        "Technisch ontwerp voor waterbeheersingswerken op de Grote Molenbeek aan de Kouterbaan/Maldersesteenweg in Londerzeel",
+        "Vlaamse Milieumaatschappij",
+        "71220000",
+        "71242000",
+        "71320000",
+        "Maken van bouwkundige ontwerpen",
+        "Architectural design services",
+        "Services de création architecturale",
+        "Architekturentwurf",
+        "Entwurf und Gestaltung, Kostenschätzung",
+        "Project- en ontwerpvoorbereiding, kostenraming",
+        "Project and design preparation, estimation of costs",
+        "Préparation du projet et de la conception, estimation des coûts",
+        "Engineering design services",
+        "Services de conception technique",
+        "Planungsleistungen im Bauwesen",
+        "Technische ontwerpdiensten"
+      ],
+      "firstSeenAt": "2026-12-23T12:30:51.048Z"
+    },
+    {
+      "id": "BOSA-3aa949e9-d86d-4591-94e3-62f43293eab8",
+      "realNotice": true,
+      "sourceId": "bosa",
+      "noticeId": "f76b2525-9f44-4543-af00-7a9017ba9d15",
+      "noticeIds": [
+        "f76b2525-9f44-4543-af00-7a9017ba9d15"
+      ],
+      "publicationWorkspaceId": "3aa949e9-d86d-4591-94e3-62f43293eab8",
+      "publicationReferenceNumbersBDA": [
+        "RFI Bouwen van betaalbare woningen_pub01"
+      ],
+      "retrievedAt": "2026-12-23T12:30:51.048Z",
+      "retrievalMethod": "BOSA e-Procurement Search API",
+      "noticeUrl": "https://www.publicprocurement.be/publication-workspaces/3aa949e9-d86d-4591-94e3-62f43293eab8/general",
+      "documentsUrl": "https://www.publicprocurement.be/publication-workspaces/3aa949e9-d86d-4591-94e3-62f43293eab8/documents",
+      "authenticatedUrl": "https://www.publicprocurement.be/supplier/enterprises/0/tendering-workspaces/publication-workspace-detail/3aa949e9-d86d-4591-94e3-62f43293eab8",
+      "authenticationMode": "BOSA supplier portal login",
+      "language": "NL",
+      "title": "RFI Bouwen van betaalbare woningen",
+      "buyer": "Gemeentebedrijf voor Stadsontwikkeling Knokke-Heist",
+      "buyerGroupId": "regions-provinces",
+      "region": "Flandre",
+      "serviceType": "PPP / Developpement",
+      "relevance": {
+        "version": "2026-10-20.1",
+        "category": "development-review",
+        "decision": "review",
+        "reason": "property-partnership-role-to-check"
+      },
+      "requiresRelevanceReview": true,
+      "procedure": "Procedure ouverte",
+      "cpv": [
+        "71530000"
+      ],
+      "contractNatures": [
+        "SERVICES"
+      ],
+      "worksAmount": null,
+      "feeAmount": null,
+      "publishedAt": "2026-12-23",
+      "deadline": "2027-02-26",
+      "status": "Avis PPP reel",
+      "risk": "Faible",
+      "matchBase": 88,
+      "summary": "Deze marktverkenning (RFI) heeft geen betrekking op een overheidsopdracht op grond van de aanbestedingsregelgeving, maar is een verzoek dat wordt gedaan om informatie te verkrijgen over de mogelijkheden tot vermarkting van gemeentelijk patrimonium. Meer bepaald de vraag tot structurele en duurzame samenwerking met een private partner tot het realiseren van ontwikkelingsprojecten in het kader van het realiseren van betaalbare woningen. Pertinence a verifier: la mission de conception ou le role accessible a une agence reste a confirmer. Donnees issues de BOSA e-Procurement. Avis integre par la veille PPP/developpement car le CPV principal peut etre travaux, concession ou services generaux. Montants travaux et honoraires non transmis par la recherche publique: a determiner.",
+      "keywords": [
+        "PPP / Developpement",
+        "Flandre",
+        "NL",
+        "BOSA",
+        "e-Procurement",
+        "marches publics",
+        "RFI Bouwen van betaalbare woningen",
+        "Gemeentebedrijf voor Stadsontwikkeling Knokke-Heist",
+        "71530000",
+        "Bouwadviezen",
+        "Construction consultancy services",
+        "Beratung im Bauwesen",
+        "Services de conseil en construction"
+      ],
+      "firstSeenAt": "2026-12-23T12:30:51.048Z"
+    },
+    {
       "id": "BOSA-ce2133f0-eff8-4d8c-968f-f6e11cc250fd",
       "realNotice": true,
       "sourceId": "bosa",
@@ -683,7 +888,7 @@
       "publicationReferenceNumbersBDA": [
         "PPP07V-2187/6594/2026323_001"
       ],
-      "retrievedAt": "2026-12-22T12:51:32.176Z",
+      "retrievedAt": "2026-12-23T12:30:51.048Z",
       "retrievalMethod": "BOSA e-Procurement Search API",
       "noticeUrl": "https://www.publicprocurement.be/publication-workspaces/ce2133f0-eff8-4d8c-968f-f6e11cc250fd/general",
       "documentsUrl": "https://www.publicprocurement.be/publication-workspaces/ce2133f0-eff8-4d8c-968f-f6e11cc250fd/documents",
@@ -749,7 +954,7 @@
       "publicationReferenceNumbersBDA": [
         "PPP02F-1636/6144/2026/029_001"
       ],
-      "retrievedAt": "2026-12-22T12:51:32.176Z",
+      "retrievedAt": "2026-12-23T12:30:51.048Z",
       "retrievalMethod": "BOSA e-Procurement Search API",
       "noticeUrl": "https://www.publicprocurement.be/publication-workspaces/20de23cb-a227-4fc0-8bee-457d6965ba9b/general",
       "documentsUrl": "https://www.publicprocurement.be/publication-workspaces/20de23cb-a227-4fc0-8bee-457d6965ba9b/documents",
@@ -815,7 +1020,7 @@
       "publicationReferenceNumbersBDA": [
         "BRUGGE-2026-030-LD_pub01"
       ],
-      "retrievedAt": "2026-12-22T12:51:32.176Z",
+      "retrievedAt": "2026-12-23T12:30:51.048Z",
       "retrievalMethod": "BOSA e-Procurement Search API",
       "noticeUrl": "https://www.publicprocurement.be/publication-workspaces/a49cf696-f48c-48f1-bde4-f9c73b707f97/general",
       "documentsUrl": "https://www.publicprocurement.be/publication-workspaces/a49cf696-f48c-48f1-bde4-f9c73b707f97/documents",
@@ -893,7 +1098,7 @@
       "publicationReferenceNumbersBDA": [
         "PPP02Z-3248/6317/2026/3248_001"
       ],
-      "retrievedAt": "2026-12-22T12:51:32.176Z",
+      "retrievedAt": "2026-12-23T12:30:51.048Z",
       "retrievalMethod": "BOSA e-Procurement Search API",
       "noticeUrl": "https://www.publicprocurement.be/publication-workspaces/fb29be0a-ca91-45da-8099-dac2370aec0b/general",
       "documentsUrl": "https://www.publicprocurement.be/publication-workspaces/fb29be0a-ca91-45da-8099-dac2370aec0b/documents",
@@ -976,7 +1181,7 @@
       "publicationReferenceNumbersBDA": [
         "PPP04C-2064/6365/SPSO 2026-03_001"
       ],
-      "retrievedAt": "2026-12-22T12:51:32.176Z",
+      "retrievedAt": "2026-12-23T12:30:51.048Z",
       "retrievalMethod": "BOSA e-Procurement Search API",
       "noticeUrl": "https://www.publicprocurement.be/publication-workspaces/3733caa2-05b3-4bb3-b24e-ea13004f34f2/general",
       "documentsUrl": "https://www.publicprocurement.be/publication-workspaces/3733caa2-05b3-4bb3-b24e-ea13004f34f2/documents",
@@ -1042,7 +1247,7 @@
       "publicationReferenceNumbersBDA": [
         "AANVLDZ_2026_pub01"
       ],
-      "retrievedAt": "2026-12-22T12:51:32.176Z",
+      "retrievedAt": "2026-12-23T12:30:51.048Z",
       "retrievalMethod": "BOSA e-Procurement Search API",
       "noticeUrl": "https://www.publicprocurement.be/publication-workspaces/72104c4b-ff65-41c6-8a63-c22e6ec28284/general",
       "documentsUrl": "https://www.publicprocurement.be/publication-workspaces/72104c4b-ff65-41c6-8a63-c22e6ec28284/documents",
@@ -1113,7 +1318,7 @@
       "publicationReferenceNumbersBDA": [
         "PPP0YL-145/6153/2026-017_001"
       ],
-      "retrievedAt": "2026-12-22T12:51:32.176Z",
+      "retrievedAt": "2026-12-23T12:30:51.048Z",
       "retrievalMethod": "BOSA e-Procurement Search API",
       "noticeUrl": "https://www.publicprocurement.be/publication-workspaces/3ba2bc0a-ad4e-43ad-87bc-298dc54d8490/general",
       "documentsUrl": "https://www.publicprocurement.be/publication-workspaces/3ba2bc0a-ad4e-43ad-87bc-298dc54d8490/documents",
@@ -1178,7 +1383,7 @@
       "publicationReferenceNumbersBDA": [
         "PPP0II-334/6117/2026028_001"
       ],
-      "retrievedAt": "2026-12-22T12:51:32.176Z",
+      "retrievedAt": "2026-12-23T12:30:51.048Z",
       "retrievalMethod": "BOSA e-Procurement Search API",
       "noticeUrl": "https://www.publicprocurement.be/publication-workspaces/6ab83333-56e7-4474-a41c-26a6182688de/general",
       "documentsUrl": "https://www.publicprocurement.be/publication-workspaces/6ab83333-56e7-4474-a41c-26a6182688de/documents",
@@ -1249,7 +1454,7 @@
       "publicationReferenceNumbersBDA": [
         "PPP06G-2492/6273/AD/OL/VERKOOPKERK/2026/54_001"
       ],
-      "retrievedAt": "2026-12-22T12:51:32.176Z",
+      "retrievedAt": "2026-12-23T12:30:51.048Z",
       "retrievalMethod": "BOSA e-Procurement Search API",
       "noticeUrl": "https://www.publicprocurement.be/publication-workspaces/44596145-b9bd-4d54-88f3-bd608bd3e2ab/general",
       "documentsUrl": "https://www.publicprocurement.be/publication-workspaces/44596145-b9bd-4d54-88f3-bd608bd3e2ab/documents",
@@ -1314,7 +1519,7 @@
       "publicationReferenceNumbersBDA": [
         "2026/642/DMD/juridische zaken/RR_pub01"
       ],
-      "retrievedAt": "2026-12-22T12:51:32.176Z",
+      "retrievedAt": "2026-12-23T12:30:51.048Z",
       "retrievalMethod": "BOSA e-Procurement Search API",
       "noticeUrl": "https://www.publicprocurement.be/publication-workspaces/e851532b-c902-445d-a1b5-b7dc3a4525ce/general",
       "documentsUrl": "https://www.publicprocurement.be/publication-workspaces/e851532b-c902-445d-a1b5-b7dc3a4525ce/documents",
@@ -1380,8 +1585,8 @@
         "Dienstverlening op het gebied van architectuur, bouwkunde en planning",
         "Entwurf und Gestaltung, Kostenschätzung",
         "Project- en ontwerpvoorbereiding, kostenraming",
-        "Préparation du projet et de la conception, estimation des coûts",
         "Project and design preparation, estimation of costs",
+        "Préparation du projet et de la conception, estimation des coûts",
         "Planentwürfe (Systeme und Integration)",
         "Draft plans (systems and integration)",
         "Ontwerpplannen (systemen en integratie)",
@@ -1409,7 +1614,7 @@
       "publicationReferenceNumbersBDA": [
         "12294_pub01"
       ],
-      "retrievedAt": "2026-12-22T12:51:32.176Z",
+      "retrievedAt": "2026-12-23T12:30:51.048Z",
       "retrievalMethod": "BOSA e-Procurement Search API",
       "noticeUrl": "https://www.publicprocurement.be/publication-workspaces/23b8c885-354b-46e0-b580-48262d2ef961/general",
       "documentsUrl": "https://www.publicprocurement.be/publication-workspaces/23b8c885-354b-46e0-b580-48262d2ef961/documents",
@@ -1480,7 +1685,7 @@
       "publicationReferenceNumbersBDA": [
         "PPP00M-5513/6459/26/371_001"
       ],
-      "retrievedAt": "2026-12-22T12:51:32.176Z",
+      "retrievedAt": "2026-12-23T12:30:51.048Z",
       "retrievalMethod": "BOSA e-Procurement Search API",
       "noticeUrl": "https://www.publicprocurement.be/publication-workspaces/930bee49-4199-4842-ba33-336a067e3e80/general",
       "documentsUrl": "https://www.publicprocurement.be/publication-workspaces/930bee49-4199-4842-ba33-336a067e3e80/documents",
@@ -1545,7 +1750,7 @@
       "publicationReferenceNumbersBDA": [
         "PPP0R1-165/6147/WP4603-BOUW_001"
       ],
-      "retrievedAt": "2026-12-22T12:51:32.176Z",
+      "retrievedAt": "2026-12-23T12:30:51.048Z",
       "retrievalMethod": "BOSA e-Procurement Search API",
       "noticeUrl": "https://www.publicprocurement.be/publication-workspaces/bf07f458-4726-487f-a0e4-cc1baa6821f0/general",
       "documentsUrl": "https://www.publicprocurement.be/publication-workspaces/bf07f458-4726-487f-a0e4-cc1baa6821f0/documents",
@@ -1610,7 +1815,7 @@
       "publicationReferenceNumbersBDA": [
         "PPP088-2275/6532/2026/OD_02/STAD_001"
       ],
-      "retrievedAt": "2026-12-22T12:51:32.176Z",
+      "retrievedAt": "2026-12-23T12:30:51.048Z",
       "retrievalMethod": "BOSA e-Procurement Search API",
       "noticeUrl": "https://www.publicprocurement.be/publication-workspaces/8e6b62d4-46d8-4d69-8d15-cb710de0f6f9/general",
       "documentsUrl": "https://www.publicprocurement.be/publication-workspaces/8e6b62d4-46d8-4d69-8d15-cb710de0f6f9/documents",
@@ -1641,7 +1846,7 @@
       "publishedAt": "2026-12-08",
       "deadline": "2027-01-12",
       "status": "Avis BOSA reel",
-      "risk": "Faible",
+      "risk": "Moyen",
       "matchBase": 82,
       "summary": "De maximale sloop- en nieuwbouwkost bedraagt 1.700.000€ incl BTW. Donnees issues de BOSA e-Procurement. Montants travaux et honoraires non transmis par la recherche publique: a determiner.",
       "keywords": [
@@ -1675,7 +1880,7 @@
       "publicationReferenceNumbersBDA": [
         "2026-012/01_pub01"
       ],
-      "retrievedAt": "2026-12-22T12:51:32.176Z",
+      "retrievedAt": "2026-12-23T12:30:51.048Z",
       "retrievalMethod": "BOSA e-Procurement Search API",
       "noticeUrl": "https://www.publicprocurement.be/publication-workspaces/c116b645-8f69-452e-a35f-e55671490eaf/general",
       "documentsUrl": "https://www.publicprocurement.be/publication-workspaces/c116b645-8f69-452e-a35f-e55671490eaf/documents",
@@ -1740,7 +1945,7 @@
       "publicationReferenceNumbersBDA": [
         "2026-49-OD_pub01"
       ],
-      "retrievedAt": "2026-12-22T12:51:32.176Z",
+      "retrievedAt": "2026-12-23T12:30:51.048Z",
       "retrievalMethod": "BOSA e-Procurement Search API",
       "noticeUrl": "https://www.publicprocurement.be/publication-workspaces/ee0e9c8c-3c83-422b-a44d-ba57795ed070/general",
       "documentsUrl": "https://www.publicprocurement.be/publication-workspaces/ee0e9c8c-3c83-422b-a44d-ba57795ed070/documents",
@@ -1806,7 +2011,7 @@
       "publicationReferenceNumbersBDA": [
         "PPP0KO-928/6394/WHA/2026/078_001"
       ],
-      "retrievedAt": "2026-12-22T12:51:32.176Z",
+      "retrievedAt": "2026-12-23T12:30:51.048Z",
       "retrievalMethod": "BOSA e-Procurement Search API",
       "noticeUrl": "https://www.publicprocurement.be/publication-workspaces/83cc75b0-9fa0-4c00-a2ef-e8b8a1850edf/general",
       "documentsUrl": "https://www.publicprocurement.be/publication-workspaces/83cc75b0-9fa0-4c00-a2ef-e8b8a1850edf/documents",
@@ -1855,8 +2060,8 @@
         "71000000",
         "71200000",
         "Services d'architecture, services de construction, services d'ingénierie et services d'inspection",
-        "Architectural, construction, engineering and inspection services",
         "Dienstverlening op het gebied van architectuur, bouwkunde, civiele techniek en inspectie",
+        "Architectural, construction, engineering and inspection services",
         "Dienstleistungen von Architektur-, Konstruktions- und Ingenieurbüros und Prüfstellen",
         "Dienstverlening op het gebied van architectuur en dergelijke",
         "Dienstleistungen von Architekturbüros",
@@ -1877,7 +2082,7 @@
       "publicationReferenceNumbersBDA": [
         "PPP0KI-1453/6129/FM/2026/065_001"
       ],
-      "retrievedAt": "2026-12-22T12:51:32.176Z",
+      "retrievedAt": "2026-12-23T12:30:51.048Z",
       "retrievalMethod": "BOSA e-Procurement Search API",
       "noticeUrl": "https://www.publicprocurement.be/publication-workspaces/4a95ce88-8ea1-4213-b784-60622f267178/general",
       "documentsUrl": "https://www.publicprocurement.be/publication-workspaces/4a95ce88-8ea1-4213-b784-60622f267178/documents",
@@ -2002,7 +2207,7 @@
       "publicationReferenceNumbersBDA": [
         "PPP0HR-1423/6053/2026008_001"
       ],
-      "retrievedAt": "2026-12-22T12:51:32.176Z",
+      "retrievedAt": "2026-12-23T12:30:51.048Z",
       "retrievalMethod": "BOSA e-Procurement Search API",
       "noticeUrl": "https://www.publicprocurement.be/publication-workspaces/143c3b29-0ad4-4149-ba84-67c8d9602dcb/general",
       "documentsUrl": "https://www.publicprocurement.be/publication-workspaces/143c3b29-0ad4-4149-ba84-67c8d9602dcb/documents",
@@ -2073,7 +2278,7 @@
       "publicationReferenceNumbersBDA": [
         "COD2299611SH6-10540_pub01"
       ],
-      "retrievedAt": "2026-12-22T12:51:32.176Z",
+      "retrievedAt": "2026-12-23T12:30:51.048Z",
       "retrievalMethod": "BOSA e-Procurement Search API",
       "noticeUrl": "https://www.publicprocurement.be/publication-workspaces/e33b80ba-dc50-4b05-82a3-adea720591f4/general",
       "documentsUrl": "https://www.publicprocurement.be/publication-workspaces/e33b80ba-dc50-4b05-82a3-adea720591f4/documents",
@@ -2150,7 +2355,7 @@
       "publicationReferenceNumbersBDA": [
         "SLBO.MP/2026/262_pub01"
       ],
-      "retrievedAt": "2026-12-22T12:51:32.176Z",
+      "retrievedAt": "2026-12-23T12:30:51.048Z",
       "retrievalMethod": "BOSA e-Procurement Search API",
       "noticeUrl": "https://www.publicprocurement.be/publication-workspaces/3b8d3d21-40b2-4356-a339-d70fe0950050/general",
       "documentsUrl": "https://www.publicprocurement.be/publication-workspaces/3b8d3d21-40b2-4356-a339-d70fe0950050/documents",
@@ -2270,7 +2475,7 @@
       "publicationReferenceNumbersBDA": [
         "TVL/2026/2029/OOP/VAS_pub01"
       ],
-      "retrievedAt": "2026-12-22T12:51:32.176Z",
+      "retrievedAt": "2026-12-23T12:30:51.048Z",
       "retrievalMethod": "BOSA e-Procurement Search API",
       "noticeUrl": "https://www.publicprocurement.be/publication-workspaces/69f71857-5d9d-4ab0-a429-b465ac6cf59c/general",
       "documentsUrl": "https://www.publicprocurement.be/publication-workspaces/69f71857-5d9d-4ab0-a429-b465ac6cf59c/documents",
@@ -2334,7 +2539,7 @@
       "publicationReferenceNumbersBDA": [
         "Procare vzw 2026/1 CAS_pub01"
       ],
-      "retrievedAt": "2026-12-22T12:51:32.176Z",
+      "retrievedAt": "2026-12-23T12:30:51.048Z",
       "retrievalMethod": "BOSA e-Procurement Search API",
       "noticeUrl": "https://www.publicprocurement.be/publication-workspaces/6715cdd0-2e9e-4a89-a218-bef8ec7664db/general",
       "documentsUrl": "https://www.publicprocurement.be/publication-workspaces/6715cdd0-2e9e-4a89-a218-bef8ec7664db/documents",
@@ -2404,7 +2609,7 @@
       "publicationReferenceNumbersBDA": [
         "PPP0MX-279/6058/2026-003_001"
       ],
-      "retrievedAt": "2026-12-22T12:51:32.176Z",
+      "retrievedAt": "2026-12-23T12:30:51.048Z",
       "retrievalMethod": "BOSA e-Procurement Search API",
       "noticeUrl": "https://www.publicprocurement.be/publication-workspaces/c340ce4a-d0f0-4881-bcc7-cbea731c2a6d/general",
       "documentsUrl": "https://www.publicprocurement.be/publication-workspaces/c340ce4a-d0f0-4881-bcc7-cbea731c2a6d/documents",
@@ -2469,7 +2674,7 @@
       "publicationReferenceNumbersBDA": [
         "RWT-2026/108_pub01"
       ],
-      "retrievedAt": "2026-12-22T12:51:32.176Z",
+      "retrievedAt": "2026-12-23T12:30:51.048Z",
       "retrievalMethod": "BOSA e-Procurement Search API",
       "noticeUrl": "https://www.publicprocurement.be/publication-workspaces/5076436a-ef21-42de-b3de-12e47eb59c12/general",
       "documentsUrl": "https://www.publicprocurement.be/publication-workspaces/5076436a-ef21-42de-b3de-12e47eb59c12/documents",
@@ -2522,71 +2727,6 @@
       "firstSeenAt": "2026-12-09T19:10:02.991Z"
     },
     {
-      "id": "BOSA-d06d858b-2103-46d1-9233-56b5dffc9440",
-      "realNotice": true,
-      "sourceId": "bosa",
-      "noticeId": "2e6b8732-b1a8-4e66-8e32-2839bc7d5d9a",
-      "noticeIds": [
-        "2e6b8732-b1a8-4e66-8e32-2839bc7d5d9a",
-        "06938865-2847-4eca-8f58-f547f161f41c"
-      ],
-      "publicationWorkspaceId": "d06d858b-2103-46d1-9233-56b5dffc9440",
-      "publicationReferenceNumbersBDA": [
-        "CHULG/26.082_pub01"
-      ],
-      "retrievedAt": "2026-12-22T12:51:32.176Z",
-      "retrievalMethod": "BOSA e-Procurement Search API",
-      "noticeUrl": "https://www.publicprocurement.be/publication-workspaces/d06d858b-2103-46d1-9233-56b5dffc9440/general",
-      "documentsUrl": "https://www.publicprocurement.be/publication-workspaces/d06d858b-2103-46d1-9233-56b5dffc9440/documents",
-      "authenticatedUrl": "https://www.publicprocurement.be/supplier/enterprises/0/tendering-workspaces/publication-workspace-detail/d06d858b-2103-46d1-9233-56b5dffc9440",
-      "authenticationMode": "BOSA supplier portal login",
-      "language": "FR",
-      "title": "LA TRANSFORMATION, L’EXTENSION ET LA MODERNISATION DES SERVICES D’IMAGERIE MÉDICALE ET DES URGENCES DU CHU DE LIÈGE – SITE DU SART TILMAN : MARCHÉ DE TRAVAUX COMPRENANT LA CONCEPTION ET LA RÉALISATION DE L’OUVRAGE (DESIGN & BUILD)",
-      "buyer": "Centre Hospitalier Universitaire de Liège",
-      "buyerGroupId": "regions-provinces",
-      "region": "Wallonie",
-      "serviceType": "PPP / Developpement",
-      "relevance": {
-        "version": "2026-10-20.1",
-        "category": "design-build",
-        "decision": "include",
-        "reason": "explicit-design-and-build"
-      },
-      "requiresRelevanceReview": false,
-      "procedure": "Procedure negociee",
-      "cpv": [
-        "45000000"
-      ],
-      "contractNatures": [
-        "WORKS"
-      ],
-      "worksAmount": null,
-      "feeAmount": null,
-      "publishedAt": "2026-12-21",
-      "deadline": "2026-12-22",
-      "status": "Avis PPP reel",
-      "risk": "Eleve",
-      "matchBase": 88,
-      "summary": "LA TRANSFORMATION, L’EXTENSION ET LA MODERNISATION DES SERVICES D’IMAGERIE MÉDICALE ET DES URGENCES DU CHU DE LIÈGE – SITE DU SART TILMAN : MARCHÉ DE TRAVAUX COMPRENANT LA CONCEPTION ET LA RÉALISATION DE L’OUVRAGE (DESIGN & BUILD) DOSSIER DE CANDIDATURE Donnees issues de BOSA e-Procurement. Avis integre par la veille PPP/developpement car le CPV principal peut etre travaux, concession ou services generaux. Montants travaux et honoraires non transmis par la recherche publique: a determiner.",
-      "keywords": [
-        "PPP / Developpement",
-        "Wallonie",
-        "FR",
-        "BOSA",
-        "e-Procurement",
-        "marches publics",
-        "design build",
-        "LA TRANSFORMATION, L’EXTENSION ET LA MODERNISATION DES SERVICES D’IMAGERIE MÉDICALE ET DES URGENCES DU CHU DE LIÈGE – SITE DU SART TILMAN : MARCHÉ DE TRAVAUX COMPRENANT LA CONCEPTION ET LA RÉALISATION DE L’OUVRAGE (DESIGN & BUILD)",
-        "Centre Hospitalier Universitaire de Liège",
-        "45000000",
-        "Bauarbeiten",
-        "Travaux de construction",
-        "Bouwwerkzaamheden",
-        "Construction work"
-      ],
-      "firstSeenAt": "2026-12-21T13:20:16.141Z"
-    },
-    {
       "id": "BOSA-56217e7d-49b1-4ab3-b4d5-cb9b0b8acd7d",
       "realNotice": true,
       "sourceId": "bosa",
@@ -2599,7 +2739,7 @@
       "publicationReferenceNumbersBDA": [
         "S-266-26-000_pub01"
       ],
-      "retrievedAt": "2026-12-22T12:51:32.176Z",
+      "retrievedAt": "2026-12-23T12:30:51.048Z",
       "retrievalMethod": "BOSA e-Procurement Search API",
       "noticeUrl": "https://www.publicprocurement.be/publication-workspaces/56217e7d-49b1-4ab3-b4d5-cb9b0b8acd7d/general",
       "documentsUrl": "https://www.publicprocurement.be/publication-workspaces/56217e7d-49b1-4ab3-b4d5-cb9b0b8acd7d/documents",
@@ -2665,7 +2805,7 @@
       "publicationReferenceNumbersBDA": [
         "PPP0UX-545/6097/AB-510_001"
       ],
-      "retrievedAt": "2026-12-22T12:51:32.176Z",
+      "retrievedAt": "2026-12-23T12:30:51.048Z",
       "retrievalMethod": "BOSA e-Procurement Search API",
       "noticeUrl": "https://www.publicprocurement.be/publication-workspaces/3052e87a-0728-4cd9-89af-aa2553d3927c/general",
       "documentsUrl": "https://www.publicprocurement.be/publication-workspaces/3052e87a-0728-4cd9-89af-aa2553d3927c/documents",
@@ -2730,7 +2870,7 @@
       "publicationReferenceNumbersBDA": [
         "PPP0B5-2675/6223/2026/558_001"
       ],
-      "retrievedAt": "2026-12-22T12:51:32.176Z",
+      "retrievedAt": "2026-12-23T12:30:51.048Z",
       "retrievalMethod": "BOSA e-Procurement Search API",
       "noticeUrl": "https://www.publicprocurement.be/publication-workspaces/9f172162-f0e7-43f2-969b-9e853803cd56/general",
       "documentsUrl": "https://www.publicprocurement.be/publication-workspaces/9f172162-f0e7-43f2-969b-9e853803cd56/documents",
@@ -2795,7 +2935,7 @@
       "publicationReferenceNumbersBDA": [
         "ERF-26-25_pub01"
       ],
-      "retrievedAt": "2026-12-22T12:51:32.176Z",
+      "retrievedAt": "2026-12-23T12:30:51.048Z",
       "retrievalMethod": "BOSA e-Procurement Search API",
       "noticeUrl": "https://www.publicprocurement.be/publication-workspaces/5bef1688-c50e-4e8f-a8b1-5052bfa8949b/general",
       "documentsUrl": "https://www.publicprocurement.be/publication-workspaces/5bef1688-c50e-4e8f-a8b1-5052bfa8949b/documents",
@@ -2840,8 +2980,8 @@
         "Erfgoedstichting Vlaams-Brabant SON",
         "71000000",
         "Services d'architecture, services de construction, services d'ingénierie et services d'inspection",
-        "Dienstverlening op het gebied van architectuur, bouwkunde, civiele techniek en inspectie",
         "Architectural, construction, engineering and inspection services",
+        "Dienstverlening op het gebied van architectuur, bouwkunde, civiele techniek en inspectie",
         "Dienstleistungen von Architektur-, Konstruktions- und Ingenieurbüros und Prüfstellen"
       ],
       "firstSeenAt": "2026-12-07T17:20:19.554Z"
@@ -2858,7 +2998,7 @@
       "publicationReferenceNumbersBDA": [
         "2026040_pub01"
       ],
-      "retrievedAt": "2026-12-22T12:51:32.176Z",
+      "retrievedAt": "2026-12-23T12:30:51.048Z",
       "retrievalMethod": "BOSA e-Procurement Search API",
       "noticeUrl": "https://www.publicprocurement.be/publication-workspaces/4b769a8c-55e3-4145-a1f6-75cd1ab52a76/general",
       "documentsUrl": "https://www.publicprocurement.be/publication-workspaces/4b769a8c-55e3-4145-a1f6-75cd1ab52a76/documents",
@@ -2922,7 +3062,7 @@
       "publicationReferenceNumbersBDA": [
         "PPP0LF-6048/6285/DI/A/26/1198_001"
       ],
-      "retrievedAt": "2026-12-22T12:51:32.176Z",
+      "retrievedAt": "2026-12-23T12:30:51.048Z",
       "retrievalMethod": "BOSA e-Procurement Search API",
       "noticeUrl": "https://www.publicprocurement.be/publication-workspaces/2307a8eb-3008-4d5c-aec3-863c048d7dfd/general",
       "documentsUrl": "https://www.publicprocurement.be/publication-workspaces/2307a8eb-3008-4d5c-aec3-863c048d7dfd/documents",
@@ -2986,7 +3126,7 @@
       "publicationReferenceNumbersBDA": [
         "PPP095-7189/6634/GO/50801/09254001/2026/7189/HU_001"
       ],
-      "retrievedAt": "2026-12-22T12:51:32.176Z",
+      "retrievedAt": "2026-12-23T12:30:51.048Z",
       "retrievalMethod": "BOSA e-Procurement Search API",
       "noticeUrl": "https://www.publicprocurement.be/publication-workspaces/0185087b-45bf-4aa9-8fed-c22819d1bd36/general",
       "documentsUrl": "https://www.publicprocurement.be/publication-workspaces/0185087b-45bf-4aa9-8fed-c22819d1bd36/documents",
@@ -3057,7 +3197,7 @@
       "publicationReferenceNumbersBDA": [
         "PPS Herentals - Sportcomplex_pub01"
       ],
-      "retrievedAt": "2026-12-22T12:51:32.176Z",
+      "retrievedAt": "2026-12-23T12:30:51.048Z",
       "retrievalMethod": "BOSA e-Procurement Search API",
       "noticeUrl": "https://www.publicprocurement.be/publication-workspaces/989255cd-80ac-476c-90d7-debed589787b/general",
       "documentsUrl": "https://www.publicprocurement.be/publication-workspaces/989255cd-80ac-476c-90d7-debed589787b/documents",
@@ -3130,7 +3270,7 @@
       "publicationReferenceNumbersBDA": [
         "RWT-2026/104_pub01"
       ],
-      "retrievedAt": "2026-12-22T12:51:32.176Z",
+      "retrievedAt": "2026-12-23T12:30:51.048Z",
       "retrievalMethod": "BOSA e-Procurement Search API",
       "noticeUrl": "https://www.publicprocurement.be/publication-workspaces/94578c7c-2258-4fb7-93c2-269809249e44/general",
       "documentsUrl": "https://www.publicprocurement.be/publication-workspaces/94578c7c-2258-4fb7-93c2-269809249e44/documents",
@@ -3194,7 +3334,7 @@
       "publicationReferenceNumbersBDA": [
         "WOV/INV/R42/1/U  – DWV-OTS-PPS-01_pub01"
       ],
-      "retrievedAt": "2026-12-22T12:51:32.176Z",
+      "retrievedAt": "2026-12-23T12:30:51.048Z",
       "retrievalMethod": "BOSA e-Procurement Search API",
       "noticeUrl": "https://www.publicprocurement.be/publication-workspaces/c3efe92f-2a11-44cb-b2a5-14e729f4e65f/general",
       "documentsUrl": "https://www.publicprocurement.be/publication-workspaces/c3efe92f-2a11-44cb-b2a5-14e729f4e65f/documents",
@@ -3276,7 +3416,7 @@
       "publicationReferenceNumbersBDA": [
         "DWV-A8H-PPS-01_pub01"
       ],
-      "retrievedAt": "2026-12-22T12:51:32.176Z",
+      "retrievedAt": "2026-12-23T12:30:51.048Z",
       "retrievalMethod": "BOSA e-Procurement Search API",
       "noticeUrl": "https://www.publicprocurement.be/publication-workspaces/55fa4983-ecb8-42ab-a290-10efe5853616/general",
       "documentsUrl": "https://www.publicprocurement.be/publication-workspaces/55fa4983-ecb8-42ab-a290-10efe5853616/documents",
@@ -3358,7 +3498,7 @@
       "publicationReferenceNumbersBDA": [
         "PPP005-2636/6308/GEB_W_2025_006_001"
       ],
-      "retrievedAt": "2026-12-22T12:51:32.176Z",
+      "retrievedAt": "2026-12-23T12:30:51.048Z",
       "retrievalMethod": "BOSA e-Procurement Search API",
       "noticeUrl": "https://www.publicprocurement.be/publication-workspaces/a9927ce4-4737-4f6b-b875-32f2ff8a4dd4/general",
       "documentsUrl": "https://www.publicprocurement.be/publication-workspaces/a9927ce4-4737-4f6b-b875-32f2ff8a4dd4/documents",
@@ -3423,7 +3563,7 @@
       "publicationReferenceNumbersBDA": [
         "2026/01_pub01"
       ],
-      "retrievedAt": "2026-12-22T12:51:32.176Z",
+      "retrievedAt": "2026-12-23T12:30:51.048Z",
       "retrievalMethod": "BOSA e-Procurement Search API",
       "noticeUrl": "https://www.publicprocurement.be/publication-workspaces/b3fa9f21-a2b7-4693-b274-16c3d82617de/general",
       "documentsUrl": "https://www.publicprocurement.be/publication-workspaces/b3fa9f21-a2b7-4693-b274-16c3d82617de/documents",
@@ -3500,7 +3640,7 @@
       "publicationReferenceNumbersBDA": [
         "TO/INV/RUP/4 – DWV-TLP.RPL-PPS-01_pub01"
       ],
-      "retrievedAt": "2026-12-22T12:51:32.176Z",
+      "retrievedAt": "2026-12-23T12:30:51.048Z",
       "retrievalMethod": "BOSA e-Procurement Search API",
       "noticeUrl": "https://www.publicprocurement.be/publication-workspaces/f8858f6b-8214-41eb-a55b-659cf85ec150/general",
       "documentsUrl": "https://www.publicprocurement.be/publication-workspaces/f8858f6b-8214-41eb-a55b-659cf85ec150/documents",
@@ -3571,7 +3711,7 @@
       "publicationReferenceNumbersBDA": [
         "PPP04D-4096/6463/ID4096_001"
       ],
-      "retrievedAt": "2026-12-22T12:51:32.176Z",
+      "retrievedAt": "2026-12-23T12:30:51.048Z",
       "retrievalMethod": "BOSA e-Procurement Search API",
       "noticeUrl": "https://www.publicprocurement.be/publication-workspaces/b1109e85-f1b0-4f8e-92ce-bb8bfceb427a/general",
       "documentsUrl": "https://www.publicprocurement.be/publication-workspaces/b1109e85-f1b0-4f8e-92ce-bb8bfceb427a/documents",
@@ -3623,94 +3763,6 @@
       "firstSeenAt": "2026-12-02T00:02:51.186Z"
     },
     {
-      "id": "BOSA-3c72585a-fa1e-486b-af1c-5c69bcb4b32b",
-      "realNotice": true,
-      "sourceId": "bosa",
-      "noticeId": "085f9221-a0f8-477c-b895-5c89c1398619",
-      "noticeIds": [
-        "085f9221-a0f8-477c-b895-5c89c1398619"
-      ],
-      "publicationWorkspaceId": "3c72585a-fa1e-486b-af1c-5c69bcb4b32b",
-      "publicationReferenceNumbersBDA": [
-        "PPP0ZJ-194/6281/2026/194_001"
-      ],
-      "retrievedAt": "2026-12-22T12:51:32.176Z",
-      "retrievalMethod": "BOSA e-Procurement Search API",
-      "noticeUrl": "https://www.publicprocurement.be/publication-workspaces/3c72585a-fa1e-486b-af1c-5c69bcb4b32b/general",
-      "documentsUrl": "https://www.publicprocurement.be/publication-workspaces/3c72585a-fa1e-486b-af1c-5c69bcb4b32b/documents",
-      "authenticatedUrl": "https://www.publicprocurement.be/supplier/enterprises/0/tendering-workspaces/publication-workspace-detail/3c72585a-fa1e-486b-af1c-5c69bcb4b32b",
-      "authenticationMode": "BOSA supplier portal login",
-      "language": "NL",
-      "title": "Design & Build Moerbeke Kinderdagverblijf fase 1 en Design fase 2",
-      "buyer": "i-mens",
-      "buyerGroupId": "regions-provinces",
-      "region": "Flandre",
-      "serviceType": "PPP / Developpement",
-      "relevance": {
-        "version": "2026-10-20.1",
-        "category": "design-build",
-        "decision": "include",
-        "reason": "explicit-design-and-build"
-      },
-      "requiresRelevanceReview": false,
-      "procedure": "Procedure negociee",
-      "cpv": [
-        "45214100",
-        "45000000",
-        "45400000",
-        "45215221",
-        "45210000"
-      ],
-      "contractNatures": [
-        "WORKS"
-      ],
-      "worksAmount": null,
-      "feeAmount": null,
-      "publishedAt": "2026-12-04",
-      "deadline": "2026-12-22",
-      "status": "Avis PPP reel",
-      "risk": "Eleve",
-      "matchBase": 88,
-      "summary": "Design & Build Moerbeke Kinderdagverblijf fase 1 en Design fase 2 Donnees issues de BOSA e-Procurement. Avis integre par la veille PPP/developpement car le CPV principal peut etre travaux, concession ou services generaux. Montants travaux et honoraires non transmis par la recherche publique: a determiner.",
-      "keywords": [
-        "PPP / Developpement",
-        "Flandre",
-        "NL",
-        "BOSA",
-        "e-Procurement",
-        "marches publics",
-        "design build",
-        "Design & Build Moerbeke Kinderdagverblijf fase 1 en Design fase 2",
-        "i-mens",
-        "45214100",
-        "45000000",
-        "45400000",
-        "45215221",
-        "45210000",
-        "Kleuterschoolgebouwen",
-        "Construction work for kindergarten buildings",
-        "Bauarbeiten für Kindergärten",
-        "Travaux de construction de jardins d'enfants",
-        "Bauarbeiten",
-        "Travaux de construction",
-        "Bouwwerkzaamheden",
-        "Construction work",
-        "Afwerking van gebouwen",
-        "Baufertigstellung",
-        "Building completion work",
-        "Travaux de parachèvement de bâtiment",
-        "Daycare centre construction work",
-        "Travaux de construction de foyers de jour",
-        "Bau von Tagesstätten",
-        "Bouwen van dagopvangcentrum",
-        "Bouwen van gebouwen",
-        "Building construction work",
-        "Travaux de construction de bâtiments",
-        "Bauleistungen im Hochbau"
-      ],
-      "firstSeenAt": "2026-12-05T14:33:39.432Z"
-    },
-    {
       "id": "BOSA-dda1737e-2917-4bcf-ac2e-cc01393e6edd",
       "realNotice": true,
       "sourceId": "bosa",
@@ -3723,7 +3775,7 @@
       "publicationReferenceNumbersBDA": [
         "RWT-2026/107_pub01"
       ],
-      "retrievedAt": "2026-12-22T12:51:32.176Z",
+      "retrievedAt": "2026-12-23T12:30:51.048Z",
       "retrievalMethod": "BOSA e-Procurement Search API",
       "noticeUrl": "https://www.publicprocurement.be/publication-workspaces/dda1737e-2917-4bcf-ac2e-cc01393e6edd/general",
       "documentsUrl": "https://www.publicprocurement.be/publication-workspaces/dda1737e-2917-4bcf-ac2e-cc01393e6edd/documents",
@@ -3787,7 +3839,7 @@
       "publicationReferenceNumbersBDA": [
         "PRLIE1145_pub01"
       ],
-      "retrievedAt": "2026-12-22T12:51:32.176Z",
+      "retrievedAt": "2026-12-23T12:30:51.048Z",
       "retrievalMethod": "BOSA e-Procurement Search API",
       "noticeUrl": "https://www.publicprocurement.be/publication-workspaces/07d68700-5a9d-4a54-a913-45403449df12/general",
       "documentsUrl": "https://www.publicprocurement.be/publication-workspaces/07d68700-5a9d-4a54-a913-45403449df12/documents",
@@ -3852,7 +3904,7 @@
       "publicationReferenceNumbersBDA": [
         "2026/2-concession_pub01"
       ],
-      "retrievedAt": "2026-12-22T12:51:32.176Z",
+      "retrievedAt": "2026-12-23T12:30:51.048Z",
       "retrievalMethod": "BOSA e-Procurement Search API",
       "noticeUrl": "https://www.publicprocurement.be/publication-workspaces/599d45b0-f8da-4b4a-8cfa-a7e84e9c4dd4/general",
       "documentsUrl": "https://www.publicprocurement.be/publication-workspaces/599d45b0-f8da-4b4a-8cfa-a7e84e9c4dd4/documents",
@@ -3915,7 +3967,7 @@
       "publicationReferenceNumbersBDA": [
         "2026/17490_pub01"
       ],
-      "retrievedAt": "2026-12-22T12:51:32.176Z",
+      "retrievedAt": "2026-12-23T12:30:51.048Z",
       "retrievalMethod": "BOSA e-Procurement Search API",
       "noticeUrl": "https://www.publicprocurement.be/publication-workspaces/00daaf1a-590d-4da8-b56c-db7bf381545a/general",
       "documentsUrl": "https://www.publicprocurement.be/publication-workspaces/00daaf1a-590d-4da8-b56c-db7bf381545a/documents",
@@ -3978,7 +4030,7 @@
       "publicationReferenceNumbersBDA": [
         "PPP0BI-5191/6397/FOREST_RQ_CQD2C_MP_T_2026_01_001"
       ],
-      "retrievedAt": "2026-12-22T12:51:32.176Z",
+      "retrievedAt": "2026-12-23T12:30:51.048Z",
       "retrievalMethod": "BOSA e-Procurement Search API",
       "noticeUrl": "https://www.publicprocurement.be/publication-workspaces/405a6f63-a377-438c-95c9-77f722ae1f71/general",
       "documentsUrl": "https://www.publicprocurement.be/publication-workspaces/405a6f63-a377-438c-95c9-77f722ae1f71/documents",
@@ -4034,8 +4086,8 @@
         "Construction work",
         "Road construction works",
         "Straßenbauarbeiten",
-        "Wegenbouwwerken",
         "Travaux de construction de routes",
+        "Wegenbouwwerken",
         "Landscaping work for playgrounds",
         "Landschaftsgärtnerische Bauleistungen für Spielplätze",
         "Travaux d'aménagement paysager de terrains de jeux",
@@ -4055,7 +4107,7 @@
       "publicationReferenceNumbersBDA": [
         "TRAV2026/12 bis_pub01"
       ],
-      "retrievedAt": "2026-12-22T12:51:32.176Z",
+      "retrievedAt": "2026-12-23T12:30:51.048Z",
       "retrievalMethod": "BOSA e-Procurement Search API",
       "noticeUrl": "https://www.publicprocurement.be/publication-workspaces/43432310-8a61-4a82-ba9a-9028dc62fa11/general",
       "documentsUrl": "https://www.publicprocurement.be/publication-workspaces/43432310-8a61-4a82-ba9a-9028dc62fa11/documents",
@@ -4120,96 +4172,6 @@
       "firstSeenAt": "2026-11-25T15:50:43.551Z"
     },
     {
-      "id": "BOSA-aba6ff9a-4dbd-4d46-ae6c-72e26d896b95",
-      "realNotice": true,
-      "sourceId": "bosa",
-      "noticeId": "2e656e38-d11d-4b80-a335-9010f206ab85",
-      "noticeIds": [
-        "2e656e38-d11d-4b80-a335-9010f206ab85"
-      ],
-      "publicationWorkspaceId": "aba6ff9a-4dbd-4d46-ae6c-72e26d896b95",
-      "publicationReferenceNumbersBDA": [
-        "20261118_pub01"
-      ],
-      "retrievedAt": "2026-12-22T12:51:32.176Z",
-      "retrievalMethod": "BOSA e-Procurement Search API",
-      "noticeUrl": "https://www.publicprocurement.be/publication-workspaces/aba6ff9a-4dbd-4d46-ae6c-72e26d896b95/general",
-      "documentsUrl": "https://www.publicprocurement.be/publication-workspaces/aba6ff9a-4dbd-4d46-ae6c-72e26d896b95/documents",
-      "authenticatedUrl": "https://www.publicprocurement.be/supplier/enterprises/0/tendering-workspaces/publication-workspace-detail/aba6ff9a-4dbd-4d46-ae6c-72e26d896b95",
-      "authenticationMode": "BOSA supplier portal login",
-      "language": "NL",
-      "title": "New Design and Build WZC Sint-Camillus Wevelgem - ontwerp en bouw van een vervangingsnieuwbouw voor het woonzorgcentrum, directe omgevingsaanleg en parking",
-      "buyer": "woonzorgcentrum Sint-Camillus",
-      "buyerGroupId": "regions-provinces",
-      "region": "Flandre",
-      "serviceType": "PPP / Developpement",
-      "relevance": {
-        "version": "2026-10-20.1",
-        "category": "design-build",
-        "decision": "include",
-        "reason": "explicit-design-and-build"
-      },
-      "requiresRelevanceReview": false,
-      "procedure": "Procedure negociee",
-      "cpv": [
-        "45215213",
-        "45112700",
-        "45111100",
-        "71200000",
-        "45223300"
-      ],
-      "contractNatures": [
-        "SERVICES",
-        "SUPPLIES",
-        "WORKS"
-      ],
-      "worksAmount": null,
-      "feeAmount": null,
-      "publishedAt": "2026-11-20",
-      "deadline": "2026-12-22",
-      "status": "Avis PPP reel",
-      "risk": "Eleve",
-      "matchBase": 88,
-      "summary": "New Design and Build WZC Sint-Camillus Wevelgem. Ontwerp en bouw van een vervangingsnieuwbouw voor het woonzorgcentrum, met gefaseerde sloop van de bestaande gebouwen, een transparant verbindingsgebouw, directe omgevingsaanleg, een parking van 42 parkeerplaatsen en vast meubilair. Ontwerp en uitvoering vormen een onlosmakelijk geheel (Design and Build). De opdracht wordt geplaatst via een Europese mededingingsprocedure met onderhandeling; deze publicatie betreft de selectiefase (oproep tot aanvraag tot deelneming). Donnees issues de BOSA e-Procurement. Avis integre par la veille PPP/developpement car le CPV principal peut etre travaux, concession ou services generaux. Montants travaux et honoraires non transmis par la recherche publique: a determiner.",
-      "keywords": [
-        "PPP / Developpement",
-        "Flandre",
-        "NL",
-        "BOSA",
-        "e-Procurement",
-        "marches publics",
-        "design build",
-        "New Design and Build WZC Sint-Camillus Wevelgem - ontwerp en bouw van een vervangingsnieuwbouw voor het woonzorgcentrum, directe omgevingsaanleg en parking",
-        "woonzorgcentrum Sint-Camillus",
-        "45215213",
-        "45112700",
-        "45111100",
-        "71200000",
-        "45223300",
-        "Travaux de construction de centres de soins",
-        "Nursing home construction work",
-        "Bau von Pflegeheimen",
-        "Bouwen van verzorgingstehuis",
-        "Landschaftsgärtnerische Arbeiten",
-        "Travaux d'aménagement paysager",
-        "Werkzaamheden voor landschapsarchitectuur",
-        "Landscaping work",
-        "Demolition work",
-        "Abbrucharbeiten",
-        "Travaux de démolition",
-        "Sloopwerkzaamheden",
-        "Dienstverlening op het gebied van architectuur en dergelijke",
-        "Dienstleistungen von Architekturbüros",
-        "Architectural and related services",
-        "Services d'architecture",
-        "Travaux de construction de parkings",
-        "Bouwen van parkeerplaats",
-        "Bau von Parkplätzen",
-        "Parking lot construction work"
-      ],
-      "firstSeenAt": "2026-11-20T14:11:34.176Z"
-    },
-    {
       "id": "BOSA-590fbee4-c363-472e-b3a6-05c2eceaec10",
       "realNotice": true,
       "sourceId": "bosa",
@@ -4221,7 +4183,7 @@
       "publicationReferenceNumbersBDA": [
         "023-2026   PCAN_pub01"
       ],
-      "retrievedAt": "2026-12-22T12:51:32.176Z",
+      "retrievedAt": "2026-12-23T12:30:51.048Z",
       "retrievalMethod": "BOSA e-Procurement Search API",
       "noticeUrl": "https://www.publicprocurement.be/publication-workspaces/590fbee4-c363-472e-b3a6-05c2eceaec10/general",
       "documentsUrl": "https://www.publicprocurement.be/publication-workspaces/590fbee4-c363-472e-b3a6-05c2eceaec10/documents",
@@ -4285,7 +4247,7 @@
       "publicationReferenceNumbersBDA": [
         "BAC/2026/040_pub01"
       ],
-      "retrievedAt": "2026-12-22T12:51:32.176Z",
+      "retrievedAt": "2026-12-23T12:30:51.048Z",
       "retrievalMethod": "BOSA e-Procurement Search API",
       "noticeUrl": "https://www.publicprocurement.be/publication-workspaces/ea0fd73f-7aa4-4b33-968a-6b526474a9f2/general",
       "documentsUrl": "https://www.publicprocurement.be/publication-workspaces/ea0fd73f-7aa4-4b33-968a-6b526474a9f2/documents",
@@ -4355,7 +4317,7 @@
       "publicationReferenceNumbersBDA": [
         "TO/INV/VIE/1/U1 – DWV-TLP.VIE-PPS-01_pub01"
       ],
-      "retrievedAt": "2026-12-22T12:51:32.176Z",
+      "retrievedAt": "2026-12-23T12:30:51.048Z",
       "retrievalMethod": "BOSA e-Procurement Search API",
       "noticeUrl": "https://www.publicprocurement.be/publication-workspaces/8930acb1-7583-4f4f-b42b-85c37008a09f/general",
       "documentsUrl": "https://www.publicprocurement.be/publication-workspaces/8930acb1-7583-4f4f-b42b-85c37008a09f/documents",
@@ -4425,7 +4387,7 @@
       "publicationReferenceNumbersBDA": [
         "430104 Andenne PPP_pub01"
       ],
-      "retrievedAt": "2026-12-22T12:51:32.176Z",
+      "retrievedAt": "2026-12-23T12:30:51.048Z",
       "retrievalMethod": "BOSA e-Procurement Search API",
       "noticeUrl": "https://www.publicprocurement.be/publication-workspaces/9f5d3fb7-ca3b-43c8-8e13-b4c67332efca/general",
       "documentsUrl": "https://www.publicprocurement.be/publication-workspaces/9f5d3fb7-ca3b-43c8-8e13-b4c67332efca/documents",
@@ -4495,7 +4457,7 @@
       "publicationReferenceNumbersBDA": [
         "2025/28_pub01"
       ],
-      "retrievedAt": "2026-12-22T12:51:32.176Z",
+      "retrievedAt": "2026-12-23T12:30:51.048Z",
       "retrievalMethod": "BOSA e-Procurement Search API",
       "noticeUrl": "https://www.publicprocurement.be/publication-workspaces/ab3f9631-29ca-4dbb-b65f-235c0c4fea96/general",
       "documentsUrl": "https://www.publicprocurement.be/publication-workspaces/ab3f9631-29ca-4dbb-b65f-235c0c4fea96/documents",
@@ -4558,7 +4520,7 @@
       "publicationReferenceNumbersBDA": [
         "MV-ZWALUWNEST-2026._pub01"
       ],
-      "retrievedAt": "2026-12-22T12:51:32.176Z",
+      "retrievedAt": "2026-12-23T12:30:51.048Z",
       "retrievalMethod": "BOSA e-Procurement Search API",
       "noticeUrl": "https://www.publicprocurement.be/publication-workspaces/9a39b182-161c-4bba-8fd6-d41d5f0962b0/general",
       "documentsUrl": "https://www.publicprocurement.be/publication-workspaces/9a39b182-161c-4bba-8fd6-d41d5f0962b0/documents",
@@ -4621,7 +4583,7 @@
       "publicationReferenceNumbersBDA": [
         "CPAS2026-11_pub01"
       ],
-      "retrievedAt": "2026-12-22T12:51:32.176Z",
+      "retrievedAt": "2026-12-23T12:30:51.048Z",
       "retrievalMethod": "BOSA e-Procurement Search API",
       "noticeUrl": "https://www.publicprocurement.be/publication-workspaces/5f025967-27e2-4c08-bb5b-775b8fe5da73/general",
       "documentsUrl": "https://www.publicprocurement.be/publication-workspaces/5f025967-27e2-4c08-bb5b-775b8fe5da73/documents",
